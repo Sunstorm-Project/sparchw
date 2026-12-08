@@ -1,11 +1,3 @@
-BPPMIDI_REPO="https://github.com/Sunstorm-Project/bppmidi.git"
-# PINNED: freezing at a specific commit avoids a silent cache trap
-# where the package fingerprint (hashed from packages/sparc-midi/)
-# stays identical while the bppmidi branch HEAD moves under us.
-# Bump by editing this line; the package fingerprint then changes
-# and downstream consumers correctly rebuild.
-BPPMIDI_REF="c1ceb1ce051dfeaf93e15afedf98e0670ded6dbd"
-
 build_sparchw_midi() (
     log "  Building sparchw midi support..."
 
@@ -13,20 +5,7 @@ build_sparchw_midi() (
     rm -rf "${build_directory}" || return 1
     mkdir -p "${build_directory}" || return 1
 
-    # Clone bppmidi repo at the pinned commit.  git clone can't combine
-    # --depth 1 with an arbitrary commit sha, so we init-then-fetch.
-    log "  Cloning bppmidi repo at ${BPPMIDI_REF}..."
-    local bppmidi_source="${build_directory}/bppmidi-src"
-    rm -rf "${bppmidi_source}" || return 1
-    mkdir -p "${bppmidi_source}" || return 1
-    (
-        cd "${bppmidi_source}" || return 1
-        git init -q
-        git remote add origin "${BPPMIDI_REPO}"
-        git fetch --depth 1 origin "${BPPMIDI_REF}"
-        git checkout -q FETCH_HEAD
-    ) > "${LOGS}/sparc-midi-clone.log" 2>&1 \
-    || { log "  bppmidi clone FAILED:"; tail -20 "${LOGS}/sparc-midi-clone.log"; return 1; }
+    local bppmidi_source="${source_directory}/bppmidi"
 
     # ────────────────────────────────────────────────────────────────
     # Kernel module (bppmidi.ko)

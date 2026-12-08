@@ -1,0 +1,298 @@
+(kicad_sch
+  (version 20231120)
+  (generator "hand-authored")
+  (generator_version "8.0")
+  (uuid "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55")
+  (paper "A4")
+
+  (title_block
+    (title "SPARC MIDI Adapter")
+    (date "2026-03-26")
+    (rev "2")
+    (comment 1 "SPARC bpp parallel port to MIDI IN/OUT/THRU")
+    (comment 2 "Parasitic power from data pins D1 and D7")
+    (comment 3 "CERN-OHL-P v2")
+    (comment 4 "Sunstorm Project")
+  )
+
+  ;; ============================================================
+  ;; Power symbols
+  ;; ============================================================
+
+  (symbol
+    (lib_id "power:GND")
+    (at 88.9 139.7 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board no)
+    (uuid "gnd-1")
+    (property "Reference" "#PWR01" (at 88.9 146.05 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 88.9 143.51 0) (effects (font (size 1.27 1.27))))
+  )
+
+  ;; ============================================================
+  ;; DB-25 connector (showing only used pins)
+  ;; ============================================================
+
+  ;; J1 — DB-25 Male (to SPARC bpp parallel port)
+  (symbol
+    (lib_id "Connector:DB25_Male")
+    (at 25.4 88.9 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (uuid "j1-db25")
+    (property "Reference" "J1" (at 25.4 55.88 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "DB25 Male" (at 25.4 58.42 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Connector_Dsub:DSUB-25_Male_Horizontal_P2.77x2.84mm_EdgePinOffset4.94mm_Housed_MountingHolesOffset7.48mm" (at 25.4 88.9 0) (effects (font (size 1.27 1.27)) hide))
+
+    (pin "2" (uuid "j1-pin2"))
+    (pin "3" (uuid "j1-pin3"))
+    (pin "9" (uuid "j1-pin9"))
+    (pin "15" (uuid "j1-pin15"))
+    (pin "25" (uuid "j1-pin25"))
+  )
+
+  ;; ============================================================
+  ;; MIDI OUT section
+  ;; ============================================================
+
+  ;; R1 — 220Ω — MIDI OUT data current limit
+  (symbol
+    (lib_id "Device:R")
+    (at 63.5 73.66 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (uuid "r1-midiout-data")
+    (property "Reference" "R1" (at 63.5 71.12 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "220" (at 63.5 76.2 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 63.5 73.66 0) (effects (font (size 1.27 1.27)) hide))
+  )
+
+  ;; R2 — 220Ω — MIDI OUT +5V reference current limit
+  (symbol
+    (lib_id "Device:R")
+    (at 63.5 66.04 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (uuid "r2-midiout-vref")
+    (property "Reference" "R2" (at 63.5 63.5 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "220" (at 63.5 68.58 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 63.5 66.04 0) (effects (font (size 1.27 1.27)) hide))
+  )
+
+  ;; J2 — DIN-5 Female — MIDI OUT
+  (symbol
+    (lib_id "Connector:DIN-5")
+    (at 88.9 71.12 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (uuid "j2-midiout")
+    (property "Reference" "J2" (at 88.9 60.96 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "MIDI OUT" (at 88.9 63.5 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Connector_Audio:Jack_DIN5_180degree" (at 88.9 71.12 0) (effects (font (size 1.27 1.27)) hide))
+
+    (pin "2" (uuid "j2-pin2"))
+    (pin "4" (uuid "j2-pin4"))
+    (pin "5" (uuid "j2-pin5"))
+  )
+
+  ;; ============================================================
+  ;; MIDI IN section
+  ;; ============================================================
+
+  ;; J3 — DIN-5 Female — MIDI IN
+  (symbol
+    (lib_id "Connector:DIN-5")
+    (at 25.4 127 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (uuid "j3-midiin")
+    (property "Reference" "J3" (at 25.4 116.84 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "MIDI IN" (at 25.4 119.38 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Connector_Audio:Jack_DIN5_180degree" (at 25.4 127 0) (effects (font (size 1.27 1.27)) hide))
+
+    (pin "4" (uuid "j3-pin4"))
+    (pin "5" (uuid "j3-pin5"))
+  )
+
+  ;; R3 — 220Ω — MIDI IN opto LED series resistor
+  (symbol
+    (lib_id "Device:R")
+    (at 50.8 121.92 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (uuid "r3-midiin-led")
+    (property "Reference" "R3" (at 50.8 119.38 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "220" (at 50.8 124.46 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 50.8 121.92 0) (effects (font (size 1.27 1.27)) hide))
+  )
+
+  ;; D1 — 1N4148 — Reverse protection across opto LED
+  (symbol
+    (lib_id "Device:D")
+    (at 63.5 115.57 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (uuid "d1-revprot")
+    (property "Reference" "D1" (at 67.31 115.57 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "1N4148" (at 71.12 115.57 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal" (at 63.5 115.57 0) (effects (font (size 1.27 1.27)) hide))
+  )
+
+  ;; U1 — 6N138 Optocoupler
+  (symbol
+    (lib_id "Isolator:6N138")
+    (at 76.2 121.92 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (uuid "u1-opto")
+    (property "Reference" "U1" (at 76.2 111.76 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "6N138" (at 76.2 114.3 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Package_DIP:DIP-8_W7.62mm" (at 76.2 121.92 0) (effects (font (size 1.27 1.27)) hide))
+
+    (pin "2" (uuid "u1-pin2"))
+    (pin "3" (uuid "u1-pin3"))
+    (pin "5" (uuid "u1-pin5"))
+    (pin "6" (uuid "u1-pin6"))
+    (pin "8" (uuid "u1-pin8"))
+  )
+
+  ;; R4 — 4.7kΩ — Opto output pull-up to VCC (D7)
+  (symbol
+    (lib_id "Device:R")
+    (at 101.6 116.84 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (uuid "r4-pullup")
+    (property "Reference" "R4" (at 104.14 116.84 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "4K7" (at 106.68 119.38 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 101.6 116.84 0) (effects (font (size 1.27 1.27)) hide))
+  )
+
+  ;; C1 — 100nF — Bypass cap on opto VCC
+  (symbol
+    (lib_id "Device:C")
+    (at 93.98 129.54 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (uuid "c1-bypass")
+    (property "Reference" "C1" (at 96.52 127 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "100n" (at 96.52 132.08 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" (at 93.98 129.54 0) (effects (font (size 1.27 1.27)) hide))
+  )
+
+  ;; ============================================================
+  ;; Wires — MIDI OUT
+  ;; ============================================================
+
+  ;; D0 (J1 pin 2) → R1
+  (wire (pts (xy 33.02 73.66) (xy 55.88 73.66)) (uuid "w-d0-r1"))
+  ;; R1 → J2 pin 5 (MIDI OUT data)
+  (wire (pts (xy 71.12 73.66) (xy 82.55 73.66)) (uuid "w-r1-j2p5"))
+
+  ;; D1 (J1 pin 3) → R2
+  (wire (pts (xy 33.02 66.04) (xy 55.88 66.04)) (uuid "w-d1-r2"))
+  ;; R2 → J2 pin 4 (MIDI OUT +5V ref)
+  (wire (pts (xy 71.12 66.04) (xy 82.55 68.58)) (uuid "w-r2-j2p4"))
+
+  ;; GND (J1 pin 25) → J2 pin 2 (shield)
+  (wire (pts (xy 33.02 80.01) (xy 82.55 80.01)) (uuid "w-gnd-j2p2"))
+
+  ;; ============================================================
+  ;; Wires — MIDI IN
+  ;; ============================================================
+
+  ;; J3 pin 5 (MIDI IN data) → U1 pin 2 (anode)
+  (wire (pts (xy 33.02 124.46) (xy 68.58 119.38)) (uuid "w-j3p5-u1p2"))
+
+  ;; J3 pin 4 → R3 → U1 pin 3 (cathode)
+  (wire (pts (xy 33.02 129.54) (xy 43.18 121.92)) (uuid "w-j3p4-r3"))
+  (wire (pts (xy 58.42 121.92) (xy 68.58 124.46)) (uuid "w-r3-u1p3"))
+
+  ;; D1 reverse protection diode across U1 pins 2-3
+  (wire (pts (xy 63.5 111.76) (xy 68.58 119.38)) (uuid "w-d1-anode"))
+  (wire (pts (xy 63.5 119.38) (xy 68.58 124.46)) (uuid "w-d1-cathode"))
+
+  ;; U1 pin 8 (VCC) → D7 net
+  (wire (pts (xy 83.82 116.84) (xy 93.98 116.84)) (uuid "w-u1p8-vcc"))
+  ;; C1 top → VCC net
+  (wire (pts (xy 93.98 116.84) (xy 93.98 127)) (uuid "w-vcc-c1top"))
+  ;; R4 top → VCC net
+  (wire (pts (xy 93.98 116.84) (xy 101.6 111.76)) (uuid "w-vcc-r4top"))
+
+  ;; U1 pin 5 (GND)
+  (wire (pts (xy 83.82 127) (xy 88.9 139.7)) (uuid "w-u1p5-gnd"))
+  ;; C1 bottom → GND
+  (wire (pts (xy 93.98 132.08) (xy 88.9 139.7)) (uuid "w-c1bot-gnd"))
+
+  ;; U1 pin 6 (output) → R4 bottom + nError net
+  (wire (pts (xy 83.82 121.92) (xy 101.6 121.92)) (uuid "w-u1p6-r4bot"))
+  ;; nError net → J1 pin 15
+  (wire (pts (xy 101.6 121.92) (xy 114.3 121.92)) (uuid "w-nerror-out"))
+
+  ;; VCC net → J1 pin 9 (D7)
+  (wire (pts (xy 93.98 116.84) (xy 114.3 116.84)) (uuid "w-vcc-d7"))
+
+  ;; ============================================================
+  ;; Net labels
+  ;; ============================================================
+
+  (label "D0" (at 40.64 73.66 0) (uuid "nl-d0")
+    (effects (font (size 1.27 1.27)))
+  )
+  (label "D1_VCC_OUT" (at 40.64 66.04 0) (uuid "nl-d1")
+    (effects (font (size 1.27 1.27)))
+  )
+  (label "D7_VCC_IN" (at 104.14 116.84 0) (uuid "nl-d7")
+    (effects (font (size 1.27 1.27)))
+  )
+  (label "nERROR" (at 107.95 121.92 0) (uuid "nl-nerror")
+    (effects (font (size 1.27 1.27)))
+  )
+  (label "GND" (at 88.9 137.16 270) (uuid "nl-gnd")
+    (effects (font (size 1.27 1.27)))
+  )
+
+  ;; ============================================================
+  ;; Text annotations
+  ;; ============================================================
+
+  (text "MIDI OUT — D0 data, D1 held high for +5V reference\nTwo 220\u03A9 resistors limit current loop to ~8 mA"
+    (at 50.8 53.34 0)
+    (effects (font (size 2.54 2.54)))
+    (uuid "txt-midiout")
+  )
+
+  (text "MIDI IN — 6N138 optocoupler provides galvanic isolation\nD7 held high provides parasitic VCC (~2.5 mA)\nnError input samples opto output for received data"
+    (at 38.1 104.14 0)
+    (effects (font (size 2.54 2.54)))
+    (uuid "txt-midiin")
+  )
+
+  (text "No external power supply required.\nDriver writes 0x87 to data register at init\nto hold D0, D1, D2, and D7 idle-high."
+    (at 38.1 149.86 0)
+    (effects (font (size 2.54 2.54)))
+    (uuid "txt-power")
+  )
+)

@@ -1,0 +1,11 @@
+#!/sbin/sh
+set -eu
+
+install_root=${PKG_INSTALL_ROOT:-/}
+for legacy in SSTspfb SSTspin SSTspau SSTspmi; do
+    if test -d "${install_root%/}/var/sadm/pkg/$legacy"; then
+        echo "sparchw: $legacy still owns files required by SSTsphw" >&2
+        exit 1
+    fi
+done
+exit 0
