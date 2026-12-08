@@ -1,0 +1,79 @@
+#!/sbin/sh
+set -eu
+
+fb() {
+    if grep '^sst_fbctl[ 	]' /etc/name_to_major >/dev/null 2>&1; then
+        :
+    else
+        /usr/sbin/add_drv -m '* 0600 root sys' sst_fbctl
+    fi
+    /usr/sbin/drvconfig -i sst_fbctl
+    # Reinstalls must not leave a formerly permissive diagnostic device behind.
+    for node in /devices/pseudo/sst_fbctl@*:sst_fbctl /dev/sst_fbctl; do
+        if test -c "$node"; then chmod 600 "$node"; fi
+    done
+    # The package metadata supplies root ownership and mode 4755 for the native
+    # guardian. No scripts, games or raw-memory utilities are setuid.
+    return 0
+}
+
+midi() {
+    if grep '^bppmidi[ 	]' /etc/name_to_major >/dev/null 2>&1; then
+        :
+    else
+        /usr/sbin/add_drv -i '"SUNW,bpp"' -m '* 0666 root sys' bppmidi
+    fi
+    # Keep the driver's permissions persistent across boots and upgrades.
+    tmp=/etc/.sst-midi-minor-perm.$$
+    trap 'rm -f "$tmp"' 0
+    trap 'exit 1' 1 2 15
+    if ls -ld "$tmp" >/dev/null 2>&1; then exit 1; fi
+    (umask 077; : > "$tmp")
+    sed '/^bppmidi:/d' /etc/minor_perm > "$tmp"
+    echo 'bppmidi:bppmidi 0666 root sys' >> "$tmp"
+    echo 'bppmidi:sequencer 0666 root sys' >> "$tmp"
+    if cmp -s "$tmp" /etc/minor_perm; then :; else cat "$tmp" > /etc/minor_perm; fi
+    # Use the legacy Solaris 7 configuration commands as the common baseline.
+    /usr/sbin/drvconfig -i bppmidi
+    /usr/sbin/devlinks
+    # Resolve the actual BPP node; do not assume devlinks creates /dev/bppmidi.
+    raw=
+    seq=
+    for node in `find /devices -type c -name '*:bppmidi' -print`; do
+        if test -n "$raw"; then echo 'sparchw: multiple BPP MIDI devices require explicit configuration' >&2; exit 1; fi
+        raw=$node
+    done
+    if test -z "$raw"; then
+        echo 'sparchw: driver registered; no BPP MIDI hardware is attached' >&2
+        return 0
+    fi
+    seq=`echo "$raw" | sed 's/:bppmidi$/:sequencer/'`
+    for link in /dev/bppmidi /dev/bppmidi0 /dev/midi0; do
+        if test -h "$link"; then
+            target=`LC_ALL=C ls -ld "$link" | /usr/bin/nawk '{print $NF}'`
+            case "$target" in ../devices/*) target=`echo "$target" | sed 's|^\.\./|/|'` ;; esac
+            if test "$target" != "$raw" && test "$target" != /dev/bppmidi; then
+                echo "sparchw: refusing to replace $link" >&2; exit 1
+            fi
+            rm "$link"
+        elif ls -ld "$link" >/dev/null 2>&1; then
+            echo "sparchw: refusing to replace $link" >&2; exit 1
+        fi
+        ln -s "$raw" "$link"
+    done
+    if test -c "$seq"; then
+        if test -h /dev/sequencer; then
+            target=`LC_ALL=C ls -ld /dev/sequencer | /usr/bin/nawk '{print $NF}'`
+            case "$target" in ../devices/*) target=`echo "$target" | sed 's|^\.\./|/|'` ;; esac
+            if test "$target" != "$seq"; then echo 'sparchw: /dev/sequencer belongs to another driver' >&2; exit 1; fi
+        elif ls -ld /dev/sequencer >/dev/null 2>&1; then
+            echo 'sparchw: refusing to replace /dev/sequencer' >&2; exit 1
+        else ln -s "$seq" /dev/sequencer; fi
+        chmod 666 "$seq"
+    fi
+    chmod 666 "$raw"
+    return 0
+}
+
+fb
+midi

@@ -1,0 +1,38 @@
+#!/sbin/sh
+set -eu
+
+fb() {
+    if test -d /var/run/sst-tcx-mode.lock || test -d /var/tmp/sst-tcx-mode.lock; then
+        echo 'sparchw: stop the active TCX session before removing the package' >&2
+        exit 1
+    fi
+    if grep '^sst_fbctl[ 	]' /etc/name_to_major >/dev/null 2>&1; then
+        /usr/sbin/rem_drv sst_fbctl
+    fi
+    return 0
+}
+
+midi() {
+    raw=
+    if test -h /dev/bppmidi; then raw=`LC_ALL=C ls -ld /dev/bppmidi | /usr/bin/nawk '{print $NF}'`; fi
+    case "$raw" in ../devices/*) raw=`echo "$raw" | sed 's|^\.\./|/|'` ;; esac
+    if grep '^bppmidi[ 	]' /etc/name_to_major >/dev/null 2>&1; then
+        /usr/sbin/rem_drv bppmidi
+    fi
+    # Remove only links owned by this driver, preserving other MIDI devices.
+    for link in /dev/bppmidi /dev/bppmidi0 /dev/midi0 /dev/sequencer; do
+        if test -h "$link"; then
+            target=`LC_ALL=C ls -ld "$link" | /usr/bin/nawk '{print $NF}'`
+            case "$target" in ../devices/*) target=`echo "$target" | sed 's|^\.\./|/|'` ;; esac
+            seq=`echo "$raw" | sed 's/:bppmidi$/:sequencer/'`
+            if test -n "$raw" && test "$target" = "$seq"; then rm "$link"; continue; fi
+            case "$target" in
+                /dev/bppmidi|/devices/*:bppmidi) rm "$link" ;;
+            esac
+        fi
+    done
+    return 0
+}
+
+fb
+midi

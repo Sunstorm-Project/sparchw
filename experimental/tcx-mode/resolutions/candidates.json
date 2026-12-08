@@ -1,0 +1,504 @@
+{
+  "status": "OFFLINE CANDIDATES ONLY",
+  "baseline_pixel_mhz": 94.50175586540364,
+  "conditional_effective_reference_mhz": 0.29348371386771316,
+  "rom_clocks": [
+    {
+      "slot": 1,
+      "mhz": 21.277569255409205
+    },
+    {
+      "slot": 2,
+      "mhz": 40.06052694294284
+    },
+    {
+      "slot": 3,
+      "mhz": 45.04975007869397
+    },
+    {
+      "slot": 4,
+      "mhz": 64.12619148009533
+    },
+    {
+      "slot": 5,
+      "mhz": 70.43609132825115
+    },
+    {
+      "slot": 6,
+      "mhz": 74.25137960853142
+    },
+    {
+      "slot": 7,
+      "mhz": 80.70802131362112
+    },
+    {
+      "slot": 8,
+      "mhz": 84.52330959390139
+    },
+    {
+      "slot": 9,
+      "mhz": 93.03433729606508
+    },
+    {
+      "slot": 10,
+      "mhz": 94.50175586540364
+    },
+    {
+      "slot": 11,
+      "mhz": 105.65413699237673
+    },
+    {
+      "slot": 12,
+      "mhz": 108.00200670331844
+    },
+    {
+      "slot": 13,
+      "mhz": 117.10000183321755
+    },
+    {
+      "slot": 14,
+      "mhz": 117.9804529748207
+    },
+    {
+      "slot": 15,
+      "mhz": 135.00250837914805
+    }
+  ],
+  "modes": [
+    {
+      "name": "320x200",
+      "width": 320,
+      "height": 200,
+      "dot_mhz": 12.5875,
+      "h_total": 400,
+      "v_logical_total": 224,
+      "scanline_repeat": 2,
+      "h_khz": 31.46875,
+      "v_hz": 70.24274553571429,
+      "sync_polarity": "-/-",
+      "tcx_logical_timing": [
+        1,
+        13,
+        19,
+        89,
+        99,
+        5,
+        6,
+        23,
+        223
+      ],
+      "nearest_rom_clock": {
+        "slot": 1,
+        "mhz": 21.277569255409205,
+        "error_percent": 69.03729299232735
+      },
+      "proposed_pll_arithmetic": {
+        "n_prog": 86,
+        "d_select": 0,
+        "postdivider": 8,
+        "mhz": 12.583114232078202,
+        "vco_mhz": 100.66491385662562,
+        "error_percent": -0.03484224764089827,
+        "board_and_vco_limits_verified": false
+      },
+      "l9zf_range_check": true,
+      "l9zf_preset_listed": false,
+      "allow_apply": false,
+      "blockers": [
+        "No physical low-clock validation",
+        "Native pixel layout/monitor image unverified",
+        "TCX scanline-repeat capability/encoding not established"
+      ]
+    },
+    {
+      "name": "320x240",
+      "width": 320,
+      "height": 240,
+      "dot_mhz": 12.6,
+      "h_total": 400,
+      "v_logical_total": 262,
+      "scanline_repeat": 2,
+      "h_khz": 31.5,
+      "v_hz": 60.11450381679389,
+      "sync_polarity": "-/-",
+      "tcx_logical_timing": [
+        1,
+        13,
+        19,
+        89,
+        99,
+        4,
+        5,
+        21,
+        261
+      ],
+      "nearest_rom_clock": {
+        "slot": 1,
+        "mhz": 21.277569255409205,
+        "error_percent": 68.86959726515242
+      },
+      "proposed_pll_arithmetic": {
+        "n_prog": 86,
+        "d_select": 0,
+        "postdivider": 8,
+        "mhz": 12.583114232078202,
+        "vco_mhz": 100.66491385662562,
+        "error_percent": -0.13401403112537347,
+        "board_and_vco_limits_verified": false
+      },
+      "l9zf_range_check": true,
+      "l9zf_preset_listed": false,
+      "allow_apply": false,
+      "blockers": [
+        "No physical low-clock validation",
+        "Native pixel layout/monitor image unverified",
+        "TCX scanline-repeat capability/encoding not established"
+      ]
+    },
+    {
+      "name": "400x300",
+      "width": 400,
+      "height": 300,
+      "dot_mhz": 20.0,
+      "h_total": 528,
+      "v_logical_total": 314,
+      "scanline_repeat": 2,
+      "h_khz": 37.878787878787875,
+      "v_hz": 60.31654120826095,
+      "sync_polarity": "-/-",
+      "tcx_logical_timing": null,
+      "nearest_rom_clock": {
+        "slot": 1,
+        "mhz": 21.277569255409205,
+        "error_percent": 6.387846277046028
+      },
+      "proposed_pll_arithmetic": {
+        "n_prog": 16,
+        "d_select": 1,
+        "postdivider": 4,
+        "mhz": 20.03026347147142,
+        "vco_mhz": 80.12105388588569,
+        "error_percent": 0.15131735735711693,
+        "board_and_vco_limits_verified": false
+      },
+      "l9zf_range_check": true,
+      "l9zf_preset_listed": false,
+      "allow_apply": false,
+      "blockers": [
+        "No physical low-clock validation",
+        "Native pixel layout/monitor image unverified",
+        "TCX scanline-repeat capability/encoding not established",
+        "positive dimensions and porches required"
+      ]
+    },
+    {
+      "name": "512x384",
+      "width": 512,
+      "height": 384,
+      "dot_mhz": 32.5,
+      "h_total": 672,
+      "v_logical_total": 403,
+      "scanline_repeat": 2,
+      "h_khz": 48.36309523809524,
+      "v_hz": 60.00384024577573,
+      "sync_polarity": "-/-",
+      "tcx_logical_timing": [
+        2,
+        19,
+        39,
+        153,
+        167,
+        0,
+        3,
+        18,
+        402
+      ],
+      "nearest_rom_clock": {
+        "slot": 2,
+        "mhz": 40.06052694294284,
+        "error_percent": 23.263159824439516
+      },
+      "proposed_pll_arithmetic": {
+        "n_prog": 186,
+        "d_select": 1,
+        "postdivider": 4,
+        "mhz": 32.50332131084923,
+        "vco_mhz": 130.01328524339692,
+        "error_percent": 0.010219417997636704,
+        "board_and_vco_limits_verified": false
+      },
+      "l9zf_range_check": true,
+      "l9zf_preset_listed": false,
+      "allow_apply": false,
+      "blockers": [
+        "No physical low-clock validation",
+        "Native pixel layout/monitor image unverified",
+        "TCX scanline-repeat capability/encoding not established"
+      ]
+    },
+    {
+      "name": "640x350",
+      "width": 640,
+      "height": 350,
+      "dot_mhz": 25.175,
+      "h_total": 800,
+      "v_logical_total": 449,
+      "scanline_repeat": 1,
+      "h_khz": 31.46875,
+      "v_hz": 70.08630289532294,
+      "sync_polarity": "-/-",
+      "tcx_logical_timing": [
+        3,
+        27,
+        39,
+        179,
+        199,
+        36,
+        38,
+        98,
+        448
+      ],
+      "nearest_rom_clock": {
+        "slot": 1,
+        "mhz": 21.277569255409205,
+        "error_percent": -15.481353503836326
+      },
+      "proposed_pll_arithmetic": {
+        "n_prog": 86,
+        "d_select": 1,
+        "postdivider": 4,
+        "mhz": 25.166228464156404,
+        "vco_mhz": 100.66491385662562,
+        "error_percent": -0.03484224764089827,
+        "board_and_vco_limits_verified": false
+      },
+      "l9zf_range_check": true,
+      "l9zf_preset_listed": false,
+      "allow_apply": false,
+      "blockers": [
+        "No physical low-clock validation",
+        "Native pixel layout/monitor image unverified"
+      ]
+    },
+    {
+      "name": "640x400",
+      "width": 640,
+      "height": 400,
+      "dot_mhz": 25.175,
+      "h_total": 800,
+      "v_logical_total": 449,
+      "scanline_repeat": 1,
+      "h_khz": 31.46875,
+      "v_hz": 70.08630289532294,
+      "sync_polarity": "-/-",
+      "tcx_logical_timing": [
+        3,
+        27,
+        39,
+        179,
+        199,
+        11,
+        13,
+        48,
+        448
+      ],
+      "nearest_rom_clock": {
+        "slot": 1,
+        "mhz": 21.277569255409205,
+        "error_percent": -15.481353503836326
+      },
+      "proposed_pll_arithmetic": {
+        "n_prog": 86,
+        "d_select": 1,
+        "postdivider": 4,
+        "mhz": 25.166228464156404,
+        "vco_mhz": 100.66491385662562,
+        "error_percent": -0.03484224764089827,
+        "board_and_vco_limits_verified": false
+      },
+      "l9zf_range_check": true,
+      "l9zf_preset_listed": false,
+      "allow_apply": false,
+      "blockers": [
+        "No physical low-clock validation",
+        "Native pixel layout/monitor image unverified"
+      ]
+    },
+    {
+      "name": "640x480@60",
+      "width": 640,
+      "height": 480,
+      "dot_mhz": 25.175,
+      "h_total": 800,
+      "v_logical_total": 525,
+      "scanline_repeat": 1,
+      "h_khz": 31.46875,
+      "v_hz": 59.94047619047619,
+      "sync_polarity": "-/-",
+      "tcx_logical_timing": [
+        3,
+        27,
+        39,
+        179,
+        199,
+        9,
+        11,
+        44,
+        524
+      ],
+      "nearest_rom_clock": {
+        "slot": 1,
+        "mhz": 21.277569255409205,
+        "error_percent": -15.481353503836326
+      },
+      "proposed_pll_arithmetic": {
+        "n_prog": 86,
+        "d_select": 1,
+        "postdivider": 4,
+        "mhz": 25.166228464156404,
+        "vco_mhz": 100.66491385662562,
+        "error_percent": -0.03484224764089827,
+        "board_and_vco_limits_verified": false
+      },
+      "l9zf_range_check": true,
+      "l9zf_preset_listed": false,
+      "allow_apply": false,
+      "blockers": [
+        "No physical low-clock validation",
+        "Native pixel layout/monitor image unverified"
+      ]
+    },
+    {
+      "name": "640x480@73",
+      "width": 640,
+      "height": 480,
+      "dot_mhz": 31.5,
+      "h_total": 832,
+      "v_logical_total": 520,
+      "scanline_repeat": 1,
+      "h_khz": 37.86057692307692,
+      "v_hz": 72.80880177514793,
+      "sync_polarity": "-/-",
+      "tcx_logical_timing": [
+        5,
+        15,
+        47,
+        203,
+        207,
+        8,
+        10,
+        39,
+        519
+      ],
+      "nearest_rom_clock": {
+        "slot": 2,
+        "mhz": 40.06052694294284,
+        "error_percent": 27.17627600934236
+      },
+      "proposed_pll_arithmetic": {
+        "n_prog": 172,
+        "d_select": 1,
+        "postdivider": 4,
+        "mhz": 31.476128312312238,
+        "vco_mhz": 125.90451324924895,
+        "error_percent": -0.0757831355167049,
+        "board_and_vco_limits_verified": false
+      },
+      "l9zf_range_check": true,
+      "l9zf_preset_listed": true,
+      "allow_apply": false,
+      "blockers": [
+        "No physical low-clock validation",
+        "Native pixel layout/monitor image unverified"
+      ]
+    },
+    {
+      "name": "640x480@75",
+      "width": 640,
+      "height": 480,
+      "dot_mhz": 31.5,
+      "h_total": 840,
+      "v_logical_total": 500,
+      "scanline_repeat": 1,
+      "h_khz": 37.5,
+      "v_hz": 75.0,
+      "sync_polarity": "-/-",
+      "tcx_logical_timing": [
+        3,
+        19,
+        49,
+        197,
+        209,
+        0,
+        3,
+        19,
+        499
+      ],
+      "nearest_rom_clock": {
+        "slot": 2,
+        "mhz": 40.06052694294284,
+        "error_percent": 27.17627600934236
+      },
+      "proposed_pll_arithmetic": {
+        "n_prog": 172,
+        "d_select": 1,
+        "postdivider": 4,
+        "mhz": 31.476128312312238,
+        "vco_mhz": 125.90451324924895,
+        "error_percent": -0.0757831355167049,
+        "board_and_vco_limits_verified": false
+      },
+      "l9zf_range_check": true,
+      "l9zf_preset_listed": true,
+      "allow_apply": false,
+      "blockers": [
+        "No physical low-clock validation",
+        "Native pixel layout/monitor image unverified"
+      ]
+    },
+    {
+      "name": "800x600@60",
+      "width": 800,
+      "height": 600,
+      "dot_mhz": 40.0,
+      "h_total": 1056,
+      "v_logical_total": 628,
+      "scanline_repeat": 1,
+      "h_khz": 37.878787878787875,
+      "v_hz": 60.31654120826095,
+      "sync_polarity": "+/+",
+      "tcx_logical_timing": [
+        9,
+        41,
+        63,
+        241,
+        263,
+        0,
+        4,
+        27,
+        627
+      ],
+      "nearest_rom_clock": {
+        "slot": 2,
+        "mhz": 40.06052694294284,
+        "error_percent": 0.15131735735711693
+      },
+      "proposed_pll_arithmetic": {
+        "n_prog": 16,
+        "d_select": 2,
+        "postdivider": 2,
+        "mhz": 40.06052694294284,
+        "vco_mhz": 80.12105388588569,
+        "error_percent": 0.15131735735711693,
+        "board_and_vco_limits_verified": false
+      },
+      "l9zf_range_check": true,
+      "l9zf_preset_listed": true,
+      "allow_apply": false,
+      "blockers": [
+        "No physical low-clock validation",
+        "Native pixel layout/monitor image unverified"
+      ]
+    }
+  ]
+}

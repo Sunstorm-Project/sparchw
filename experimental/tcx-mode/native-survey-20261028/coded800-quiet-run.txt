@@ -1,0 +1,9 @@
+ 
+trial_exit=0
+visible800_timing intervals=11 period_us=16552.000 expected_us=16554.151
+coded_source_rows_verified=592 sync_active_during_switch=1
+VISIBLE CODED ROWS: 800x600 stride800, redundant source-row IDs at left; restoration after180seconds.
+end_pattern_integrity width=800 height=600 changed_bytes=0 changed_active_rows=0 first_offset=0 last_offset=0
+visible800_restored intervals=11 period_us=15150.818 expected_us=15150.364
+visible_trial=RESTORED
+

@@ -1,0 +1,19 @@
+ 
+tcx-mode: 1152x900 period 15150.545us
+tcx-mode: 640x480 period 13342.273us
+requested 640x480 actual 640x480
+tcx-mode: 800x600 period 16553.045us
+requested 800x600 actual 800x600
+tcx-mode: 1024x768 period 16670.409us
+requested 1024x768 actual 1024x768
+tcx-mode: 640x480 period 13343.045us
+requested 320x200 actual 640x480
+tcx-mode: 1152x900 period 15150.000us
+tcx-mode: final restoration complete
+guardian_exit=0
+EYE            KQ3            KQ7            sq2            u8
+INDY3ENG       KQ4            WILLY          sq3
+KQ1NEW         KQ5            eob2           sq4
+KQ1OLD         KQ5CD          heroinesquest  sq5
+KQ2            KQ6            sq1            sq6
+

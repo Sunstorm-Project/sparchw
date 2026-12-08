@@ -1,0 +1,15 @@
+{
+  "before": {
+    "complete_intervals": 11,
+    "mean_period_us": 15149.09090909091
+  },
+  "changed": {
+    "complete_intervals": 11,
+    "mean_period_us": 15149.09090909091
+  },
+  "restored": {
+    "complete_intervals": 11,
+    "mean_period_us": 15150.272727272728
+  },
+  "interpretation": "320x200 active-start values accepted/read back; constant scan totals verified; restored. Pixel layout and monitor image unproven."
+}

@@ -1,0 +1,47 @@
+Counter discontinuity; reject capture and restore.
+baseline_restored wrap=1 t_us=2842 read_us=17 line=0
+baseline_restored wrap=2 t_us=18008 read_us=17 line=1
+baseline_restored wrap=3 t_us=33144 read_us=17 line=0
+baseline_restored wrap=4 t_us=48307 read_us=17 line=1
+baseline_restored wrap=5 t_us=63438 read_us=17 line=0
+baseline_restored wrap=6 t_us=78602 read_us=17 line=0
+baseline_restored wrap=7 t_us=93739 read_us=17 line=0
+baseline_restored wrap=8 t_us=108888 read_us=17 line=0
+baseline_restored wrap=9 t_us=124055 read_us=17 line=1
+baseline_restored wrap=10 t_us=139206 read_us=17 line=1
+baseline_restored wrap=11 t_us=154344 read_us=17 line=0
+baseline_restored wrap=12 t_us=169497 read_us=17 line=0
+baseline_restored complete_intervals=11 mean_period_us=15150.455 reads=7346
+visible_trial=FAILED_CHECK_RESTORATION
+coded_baseline_exit=1
+reg9+0x000=0x00200000
+reg9+0x040=0x300b129b
+reg9+0x080=0xffffffff
+reg9+0x09c=0x00000233
+reg9+0x0a0=0x00000005
+reg9+0x0a4=0x00000015
+reg9+0x0a8=0x0000005d
+reg9+0x0ac=0x00000173
+reg9+0x0b0=0x0000017d
+reg9+0x0c0=0x00000001
+reg9+0x0c4=0x00000009
+reg9+0x0c8=0x00000024
+reg9+0x0cc=0x000003a8
+reg9+0x818=0x03000090
+linecount_sample[0]=0x00000373
+linecount_sample[1]=0x0000038c
+linecount_sample[2]=0x00000000
+linecount_sample[3]=0x00000019
+linecount_sample[4]=0x00000031
+linecount_sample[5]=0x0000006a
+linecount_sample[6]=0x00000083
+linecount_sample[7]=0x0000009a
+linecount_sample[8]=0x000000b2
+linecount_sample[9]=0x000000c9
+linecount_sample[10]=0x00000102
+linecount_sample[11]=0x00000120
+linecount_sample[12]=0x00000139
+linecount_sample[13]=0x00000151
+linecount_sample[14]=0x00000189
+linecount_sample[15]=0x000001a2
+Snapshot complete. Active FS/PLL contents and runtime switching are not established by this read-only result.

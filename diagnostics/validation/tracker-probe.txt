@@ -1,0 +1,14 @@
+ 
+tcx-mode: 1152x900 period 15148.818us
+tcx-mode: 640x480 period 13343.273us
+requested 640x480 actual 640x480
+tcx-mode: 800x600 period 16552.636us
+requested 800x600 actual 800x600
+tcx-mode: 1024x768 period 16670.273us
+requested 1024x768 actual 1024x768
+tcx-mode: 640x480 period 13341.864us
+requested 320x200 actual 640x480
+tcx-mode: 1152x900 period 15150.000us
+tcx-mode: final restoration complete
+tracker_probe_exit=0
+

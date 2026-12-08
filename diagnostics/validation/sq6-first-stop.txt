@@ -1,0 +1,7 @@
+ 
+Setting 320 x 200 -> 320 x 200 -- 1
+sparcfb-gfx-noX: initSize 640x480, scaled to 640x480 at offset (0,0)
+tcx-mode: 1152x900 period 15150.227us
+tcx-mode: final restoration complete
+rmdir: directory "/var/tmp/sst-tcx-mode.lock": Directory does not exist
+

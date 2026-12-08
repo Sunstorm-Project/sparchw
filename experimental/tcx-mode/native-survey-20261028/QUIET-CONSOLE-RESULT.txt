@@ -1,0 +1,11 @@
+Quiet-console 1024x768 result, IMG_2679, 2026-10-28
+
+First visually good runtime 1024x768 coded test on physical SS4. User photo shows row-code columns at left and regular checkerboard without severe displaced middle tags/horizontal striping of IMG_2677. Do not infer monitor pixel-perfect calibration from handheld photo alone.
+
+Same ROM1024 tuple, FS4, sync-active transition, 180-second display. New differences: ttymon suspended, syslog console destinations redirected to log, end-window full 1MiB pattern comparison. Target period16669.636us vs16670.879 predicted.760 source row IDs verified before display. End comparison changed_bytes=0, changed_active_rows=0. Restored period15148.636us; exit0. Independent final snapshot matches all original nine timing words and misc03000090.
+
+An independent active-state su-based probe WAS performed to confirm visibility for the user. This differs from the proposed no-additional-login plan; auth console destinations had been redirected and independently verified beforehand. It produced no detected framebuffer changes during this run. Future streaming status should avoid needing that probe.
+
+Strong evidence prior console interference contaminated visible tests; changing timing/clock alone is not demonstrated to cause prior corruption. No ROM patch or special scanout reset required for this tested mode. This does not yet validate 800x600, low dot clocks, doublescan, all games, SDL autoswitching, or long-term stability. 1024x768 exceeds user's desired smaller native resolutions; it is a diagnostic milestone, not final ScummVM integration.
+
+Console remains quiet after test: PID324 stopped; syslog file destination active. Restore /bin/sh /var/tmp/tcx-console-restore.sh. No game restarted. Next useful work: apply proven console-ownership discipline to lower-resolution tests, then integrate reversible mode lifecycle with ScummVM/SDL. Do not silently treat all candidate modes as validated.

@@ -1,0 +1,14 @@
+PROPOSED ONLY; not uploaded or executed. Separate coordinated approval required.
+
+Target: ROM r1024x800x94, while retaining the current physical pixel clock. The current and destination presets both name FS10, but no FS readback is claimed. No clock-port reads/writes or PLL programming are needed: the experiment leaves whatever clock is actually running unchanged.
+
+Starting nine words: 5,15,5d,173,17d,1,9,24,3a8 (hex).
+Target nine words: 1,11,4c,13e,14c,1,9,2a,34a (hex).
+Offsets: A0,A4,A8,AC,B0,C0,C4,C8,CC. Write order follows ROM: C0,C4,C8,CC,A0,A4,A8,B0,AC.
+Target active width=(0x14c-0x4c)*4=1024; height=0x34a-0x2a=800. Target totals1332x843; period ratio=0.784275872, predicted period approximately11881.352us at the unchanged current clock. This is about84.16Hz, not94Hz; suffix is a pixel-clock profile.
+
+Use only already-existing reg7 write and reg9 read mappings. Require original fingerprint, already blanked video, sync enabled, no Xsun/game. Do not open framebuffer, unblank, create mappings, change cached geometry, touch VRAM or access control-plane. Capture counters before/during/after; require crossing from within64lines of the end to below64. Sampling loop defers terminal printing until capture ends. Counter discontinuities fail the trial and trigger restoration.
+
+Parent restores all nine captured-by-fingerprint starting words, attempting every write despite failures, verifies all nine; child watchdog restores on parent exit or3second timeout. Original fingerprint must match constants before any write, and is rechecked immediately before forking. Both paths leave clock and misc untouched. Software watchdog cannot recover panic or complete scheduling failure.
+
+Offline strict C89 host test exercises actual apply/restore functions and all18 write-failure positions. Strict -Wall -Wextra -Werror SPARC build passes. No physical validation of this new nine-register transaction yet. The previous two-register trial source remains frozen in timing_trial.c; sameclock_trial.c contains the newer deferred-output capture.

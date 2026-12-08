@@ -1,0 +1,72 @@
+before wrap=1 t_us=10784 read_us=18 line=0
+before wrap=2 t_us=25938 read_us=18 line=1
+before wrap=3 t_us=41093 read_us=18 line=1
+before wrap=4 t_us=56226 read_us=18 line=0
+before wrap=5 t_us=71386 read_us=18 line=1
+before wrap=6 t_us=86538 read_us=18 line=1
+before wrap=7 t_us=101687 read_us=18 line=1
+before wrap=8 t_us=116830 read_us=18 line=0
+before wrap=9 t_us=131979 read_us=18 line=0
+before wrap=10 t_us=147132 read_us=18 line=0
+before wrap=11 t_us=162281 read_us=18 line=0
+before wrap=12 t_us=177424 read_us=18 line=0
+before complete_intervals=11 mean_period_us=15149.091 reads=7064
+changed wrap=1 t_us=1799 read_us=18 line=0
+changed wrap=2 t_us=16944 read_us=18 line=0
+changed wrap=3 t_us=32095 read_us=18 line=0
+changed wrap=4 t_us=47243 read_us=18 line=0
+changed wrap=5 t_us=62390 read_us=18 line=0
+changed wrap=6 t_us=77555 read_us=18 line=1
+changed wrap=7 t_us=92691 read_us=18 line=0
+changed wrap=8 t_us=107858 read_us=18 line=1
+changed wrap=9 t_us=123003 read_us=18 line=0
+changed wrap=10 t_us=138149 read_us=18 line=0
+changed wrap=11 t_us=153309 read_us=18 line=1
+changed wrap=12 t_us=168439 read_us=18 line=0
+changed complete_intervals=11 mean_period_us=15149.091 reads=6828
+restored wrap=1 t_us=752 read_us=18 line=0
+restored wrap=2 t_us=15895 read_us=18 line=0
+restored wrap=3 t_us=31039 read_us=18 line=0
+restored wrap=4 t_us=46195 read_us=18 line=0
+restored wrap=5 t_us=61349 read_us=18 line=0
+restored wrap=6 t_us=76490 read_us=18 line=0
+restored wrap=7 t_us=91649 read_us=19 line=0
+restored wrap=8 t_us=106803 read_us=18 line=0
+restored wrap=9 t_us=121958 read_us=18 line=1
+restored wrap=10 t_us=137100 read_us=18 line=0
+restored wrap=11 t_us=152247 read_us=18 line=0
+restored wrap=12 t_us=167405 read_us=18 line=1
+restored complete_intervals=11 mean_period_us=15150.273 reads=6746
+trial_result=RESTORED
+trial_exit=0
+reg9+0x000=0x00200000
+reg9+0x040=0x300b129b
+reg9+0x080=0xffffffff
+reg9+0x09c=0x000001bc
+reg9+0x0a0=0x00000005
+reg9+0x0a4=0x00000015
+reg9+0x0a8=0x0000005d
+reg9+0x0ac=0x00000173
+reg9+0x0b0=0x0000017d
+reg9+0x0c0=0x00000001
+reg9+0x0c4=0x00000009
+reg9+0x0c8=0x00000024
+reg9+0x0cc=0x000003a8
+reg9+0x818=0x03000090
+linecount_sample[0]=0x000002f9
+linecount_sample[1]=0x00000311
+linecount_sample[2]=0x00000349
+linecount_sample[3]=0x00000361
+linecount_sample[4]=0x00000379
+linecount_sample[5]=0x00000390
+linecount_sample[6]=0x00000030
+linecount_sample[7]=0x0000004a
+linecount_sample[8]=0x00000061
+linecount_sample[9]=0x00000078
+linecount_sample[10]=0x000000b0
+linecount_sample[11]=0x000000cf
+linecount_sample[12]=0x000000e7
+linecount_sample[13]=0x000000ff
+linecount_sample[14]=0x00000116
+linecount_sample[15]=0x0000014e
+Snapshot complete. Active FS/PLL contents and runtime switching are not established by this read-only result.

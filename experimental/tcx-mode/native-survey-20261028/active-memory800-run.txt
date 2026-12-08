@@ -1,0 +1,46 @@
+visible800_timing intervals=11 period_us=16553.909 expected_us=16554.151
+memory_sample=0 mismatches=0 first_offset=0
+memory_sample=1 mismatches=0 first_offset=0
+memory_sample=2 mismatches=0 first_offset=0
+memory_sample=3 mismatches=0 first_offset=0
+memory_sample=4 mismatches=0 first_offset=0
+memory_sample=5 mismatches=0 first_offset=0
+memory_sample=6 mismatches=0 first_offset=0
+memory_sample=7 mismatches=0 first_offset=0
+memory_sample=8 mismatches=0 first_offset=0
+memory_sample=9 mismatches=0 first_offset=0
+ACTIVE_MEMORY_PASS: full1MiB exactly matches intended stride800 pattern across10 samples.
+visible800_restored intervals=11 period_us=15149.000 expected_us=15150.364
+visible_trial=RESTORED
+active_memory800_exit=0
+reg9+0x000=0x00200000
+reg9+0x040=0x300b129b
+reg9+0x080=0xffffffff
+reg9+0x09c=0x00000109
+reg9+0x0a0=0x00000005
+reg9+0x0a4=0x00000015
+reg9+0x0a8=0x0000005d
+reg9+0x0ac=0x00000173
+reg9+0x0b0=0x0000017d
+reg9+0x0c0=0x00000001
+reg9+0x0c4=0x00000009
+reg9+0x0c8=0x00000024
+reg9+0x0cc=0x000003a8
+reg9+0x818=0x03000090
+linecount_sample[0]=0x000002be
+linecount_sample[1]=0x000002d7
+linecount_sample[2]=0x000002ed
+linecount_sample[3]=0x00000304
+linecount_sample[4]=0x0000031c
+linecount_sample[5]=0x00000362
+linecount_sample[6]=0x0000037c
+linecount_sample[7]=0x00000392
+linecount_sample[8]=0x00000000
+linecount_sample[9]=0x00000016
+linecount_sample[10]=0x0000004e
+linecount_sample[11]=0x00000072
+linecount_sample[12]=0x0000008a
+linecount_sample[13]=0x000000a1
+linecount_sample[14]=0x000000b8
+linecount_sample[15]=0x000000f0
+Snapshot complete. Active FS/PLL contents and runtime switching are not established by this read-only result.

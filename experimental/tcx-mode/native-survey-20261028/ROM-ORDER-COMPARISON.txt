@@ -1,0 +1,9 @@
+PREPARED ONLY -- NOT EXECUTED.
+
+Conclusions so far: runtime timing and clock selection work, visible modes do not. Custom800x600 and actual ROM1024x768 both have persistent corruption.800 CPU-visible bytes remain exactly correct in blanked and active-output checks. No evidence currently establishes a need to replace ROM; no root-cause fix demonstrated.
+
+New source-audit finding: actual ROM set-resolution writes C0,C4,C8,CC,A0,A4,A8,B0,AC THEN selects the FS nibble, then updates sync state. Previous physical visible tests selectedFS before writing the new timing words. Timing register readback/frequency alone could not distinguish a pixel-fetch state sensitive to that order. Our blanking transition also differs from firmware. Neither difference is proven causal.
+
+Isolated next experiment changes ONLY forward write order on the already-used ROM1024x768 preset/FS4. Keep same DPMS blanking, clock values, pattern/stride1024, display180seconds, watchdog210seconds and proven complete cleanup. Nine timing writes followed byFS4, then existing50ms quiet interval and settling/counter checks. Do not change blanking at the same time; if image remains bad, it would not rule out the separate sync-state transition issue. No reset, linecount, strapping or serial PLL writes.
+
+Host harness asserts actual apply function writes exact nine ROM words in ROM order BEFORE the clock, and aborts at each of10 possible forward-write failures. Strict hostC89 and SPARC builds pass. Physical comparison and user observation pending.

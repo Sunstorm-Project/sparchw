@@ -1,0 +1,5 @@
+P SSTlsolc  Solaris compatibility library
+I SSTspfb   Legacy framebuffer package
+I SSTspin   Legacy input package
+I SSTspau   Legacy audio package
+I SSTspmi   Legacy MIDI package

@@ -1,0 +1,13 @@
+PROPOSED ONLY: developer must coordinate/approve graphics changes before execution.
+
+Purpose: establish whether timing writes through the ROM's corrected write alias actually change the physical scan period after Solaris boot, while keeping the current clock and 1152x900 active dimensions.
+
+Preconditions: same physical machine/kernel and reviewed loaded helper; repeat no-owner inventory (Xsun/game stopped); recapture stable nine-word r1152x900x94 fingerprint; video already blanked (misc bit0x400 clear), sync enabled (0x80 set); existing driver mappings for reg9 and reg7 available, otherwise refuse. No /dev/fb open and no new mapping.
+
+Values: through existing reg7 write alias only, set VDE+0xCC from0x3A8 to0x3B8, then VDS+0xC8 from0x24 to0x34. This increases vertical blanking by16 lines, preserving900 active lines. All horizontal registers, VSS/VSE, misc, clock/FS, PLL, strapping, framebuffer contents and software geometry stay untouched. Expected period ratio953/937 =1.017076; approximately15.408ms instead of15.150ms (~64.90Hz instead of66.01Hz). Clock-port access is not part of this experiment.
+
+Capture 12 wraps before, during and after. Child watchdog, forked before the first write, restores captured VDE/VDS on parent death/EOF or3-second timeout. Parent restores immediately after the sub-second changed-period capture and checks all nine original timings. Cancel child only after parent verifies restoration. Both restore writes are attempted if either fails; any unsuccessful check reports failure. No software watchdog can recover a kernel panic, bus fault that panics Solaris, or total scheduler failure. Test main refuses unless invoked explicitly with --apply. No apply invocation is authorized yet.
+
+The code is not installed or invoked on sparc-host. Local candidate: research/tcx-native-survey/timing_trial. Offline test harness covers actual ioctl write filtering, both failed forward writes and both failed restore writes; it does not test the real device or watchdog scheduling.
+
+Interpretation: matching timing readback plus predicted period change and restoration would prove timing programmability for this limited case, and justify the software-first path. Readback alone is weaker. Failure is not proof PROM replacement is necessary: verify alias/mapping/access details. This test does not prove changing clock slots, general resolution switching, or console/X geometry integration.

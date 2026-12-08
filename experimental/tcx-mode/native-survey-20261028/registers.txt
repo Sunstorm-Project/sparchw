@@ -1,0 +1,34 @@
+ 
+PASS: existing reg9 KVA only; 14 whitelisted read offsets; clock, control-plane and cursor accesses refused before transport.
+reg9+0x000=0x00200000
+reg9+0x040=0x300b129b
+reg9+0x080=0xffffffff
+reg9+0x09c=0x0000025d
+reg9+0x0a0=0x00000005
+reg9+0x0a4=0x00000015
+reg9+0x0a8=0x0000005d
+reg9+0x0ac=0x00000173
+reg9+0x0b0=0x0000017d
+reg9+0x0c0=0x00000001
+reg9+0x0c4=0x00000009
+reg9+0x0c8=0x00000024
+reg9+0x0cc=0x000003a8
+reg9+0x818=0x03000090
+linecount_sample[0]=0x0000035b
+linecount_sample[1]=0x00000373
+linecount_sample[2]=0x0000038b
+linecount_sample[3]=0x000003a2
+linecount_sample[4]=0x00000012
+linecount_sample[5]=0x0000002a
+linecount_sample[6]=0x00000042
+linecount_sample[7]=0x0000005a
+linecount_sample[8]=0x0000009d
+linecount_sample[9]=0x000000b7
+linecount_sample[10]=0x000000cf
+linecount_sample[11]=0x000000ed
+linecount_sample[12]=0x00000118
+linecount_sample[13]=0x00000130
+linecount_sample[14]=0x00000149
+linecount_sample[15]=0x00000161
+Snapshot complete. Active FS/PLL contents and runtime switching are not established by this read-only result.
+

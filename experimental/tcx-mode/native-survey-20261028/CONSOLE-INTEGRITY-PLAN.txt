@@ -1,0 +1,11 @@
+Follow-up after original-mode photo IMG_2678
+
+Observation: console su-success text appears in framebuffer. Prior independent active-state verification creates a fresh su login during visible windows. Console code may still use original 1152x900 layout. This is a demonstrated concurrent writer, not yet a proven cause of all image corruption.
+
+Offline experiment: generate 1024x768 pattern in 1MiB buffer, memmove by 1152 bytes (one old-layout row). Comparison detects 193840 changed bytes and 764 active rows. This demonstrates that original-stride scrolling can damage most rows; it does not identify actual console scroll count, font height, or hardware behavior.
+
+Added pattern_integrity.h to both coded trials. At normal 180-second completion parent sends D on existing watchdog pipe, child compares its existing volatile framebuffer mapping against a regenerated expected 1MiB image, reports changed byte count, active row count, and first/last differing offsets, then performs existing restoration. No additional login, mapping, clock/timing writes, or console configuration changes. No report on setup abort or watchdog expiry; those retain restoration only. A mismatch is observational and does not prevent cleanup. Allocation failure does not prevent cleanup.
+
+Validation: both trials cross-compile -mcpu=v8 -O2 -Wall -Wextra -Werror against Solaris sysroot. Host harness checks clean baseline/native images, one-byte edit, original-stride scroll, and tail-only corruption. No updated binary deployed or executed on SS4.
+
+Next coordinated visible run should avoid ALL separate remote logins until the window ends. The single launching login precedes pattern drawing. Use test output and automatic cleanup rather than an independent su-based active probe. This reduces known interference without muting system logging. A clean end-of-window memory comparison plus corrupt photo would support a scanout/output issue; changed bytes would expose a contaminated test and require characterizing those writes. End-only sampling cannot exclude transient writes that are subsequently undone.

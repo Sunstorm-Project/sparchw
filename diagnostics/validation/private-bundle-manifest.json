@@ -1,0 +1,26 @@
+{
+  "sq6.ini": {
+    "bytes": 579,
+    "sha256": "cb6b44d32c2b9ee83282c65fc872f368931dd1ab760ecf054e5dd15d73380880"
+  },
+  "bin/scummvm": {
+    "bytes": 30711996,
+    "sha256": "704b0d5a323a323095428a1813f00705375fe0bc7279ea1b577e2e0cdae7fcb3"
+  },
+  "bin/run-tcx-scummvm": {
+    "bytes": 2289,
+    "sha256": "a4f63566638075e907b7c99e12fa04103ff5c64f3341e1add0dc52d400e14b3d"
+  },
+  "bin/tcx-mode-run": {
+    "bytes": 16596,
+    "sha256": "4c29e5b79daa764862d559cbccfb7b88157937b1f04176daeeafe3b76fc5699c"
+  },
+  "lib/libSDL2-2.0.so.0": {
+    "bytes": 1453200,
+    "sha256": "902f36022cd3735a0bc61a53ebeac5aa49cb0dd4329ca4eb93653fec8b54f303"
+  },
+  "lib/libsparc_fb.so.1": {
+    "bytes": 18036,
+    "sha256": "a3fd1ad769d7e7e7485d5fc50a4af434fae0ca7a987d5337cc4cc9ea7254f174"
+  }
+}

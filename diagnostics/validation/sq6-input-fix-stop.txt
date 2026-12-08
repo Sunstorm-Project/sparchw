@@ -1,0 +1,6 @@
+ 
+WARNING: Sync::start: failed to find resource sync36.99(0, 0, 1, 8)!
+loadSRTFile('90.vmd.srt')
+tcx-mode: 1152x900 period 15148.318us
+tcx-mode: final restoration complete
+

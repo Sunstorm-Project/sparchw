@@ -1,0 +1,13 @@
+Solaris 7 TCX geometry integration audit (static; no soft-state writes)
+
+Evidence: stock tcx disassembly, physical file matches all2473 audited instruction words. Offsets below are specific to this binary, not portable ABI.
+
+Attach stores width at softstate+0 (instruction6c8), height+4 (6dc), linebytes+8 (6f4), read through tgetprop with defaults1152/900/width. Computes linebytes*height at6fc, rounds upward to1MiB minimum at708..718, stores framebuffer allocation/exposed size at+14hex (71c). Derives size*8 at+34/+44 (724/728); depending on24bit flag also size*4 at+24/+54 and size*8 at+64/+74 (73c..74c). This means reducing1024x800 does not automatically reduce mapping capacity: both old and target fit in the1MiB minimum.
+
+FB attribute reporting copies width+0, height+4, effective depth+614, and size+14 into returned structures (18d8..18f4 and1964..1980). Reported type+610 differs from physical/effective type/depth state; the attributes ioctl can alter emulation type without changing physical timing (1a8c onward). That is not a resolution-switch implementation.
+
+Other derived state includes mapping layout and cursor/console ownership. Changing only firmware properties after attach will not update cached fields; blindly writing width/height/linebytes would leave dependent structures and existing client mappings inconsistent. Do not patch kernel memory as the first integration approach.
+
+Implementation path: complete timing-only hardware proof while blanked; define an exclusive, root-only, narrowly validated mode transaction in a maintained driver/shim, with immutable old geometry and mappings captured before apply, validation of VRAM capacity, cursor quiescence, timing readback and rollback. Expose mode state coherently to framebuffer ioctls and the direct rendering backend; require Xsun/console ownership coordination. Audit console rendering and every size/stride consumer before enabling a visible mode switch. A standalone test can prove hardware timing without claiming a usable Solaris console.
+
+No evidence currently requires replacement ROM. Clock-selection hardware behavior remains untested; native1024x800 trial deliberately avoids it.

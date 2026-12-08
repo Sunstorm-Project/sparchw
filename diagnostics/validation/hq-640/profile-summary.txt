@@ -1,0 +1,36 @@
+Elapsed ms: 20016 Captured samples: 1017
+  279  27.4% AGS3::ccInstance::Run(int) [clone .localalias]
+   92   9.0% SparcFbGraphicsManager::copyRectToScreen(void const*, int, int, int, int, int)
+   84   8.3% AGS3::copyIndexedRows(unsigned char*, int, unsigned char const*, int, int, int, bool, unsigned char)
+   26   2.6% AGS3::UpdateGameOnce(bool, AGS3::AGS::Engine::IDriverDependantBitmap*, int, int)
+   19   1.9% AGS3::PrepareTextScript(AGS3::ccInstance*, char const**)
+   18   1.8% AGS3::ccInstance::PushValueToStack(AGS3::RuntimeScriptValue const&)
+   18   1.8% Common::hashit_lower(char const*)
+   14   1.4% AGS3::update_invalid_region(AGS3::AGS::Shared::Bitmap*, AGS3::AGS::Shared::Bitmap*, AGS3::DirtyRects const&, bool)
+   13   1.3% Common::EventDispatcher::dispatch()
+   11   1.1% AGS3::invalidate_rect_on_surf(int, int, int, int, AGS3::DirtyRects&)
+   11   1.1% AGS3::update_character_scale(int)
+   11   1.1% AGS3::CharacterInfo::FixupCurrentLoopAndFrame()
+   10   1.0% AGS3::update_character_move_and_anim(Std::vector<int>&)
+   10   1.0% AGS3::ccInstance::GetStackPtrOffsetRw(int)
+    9   0.9% AGS3::FindGUIID(char const*)
+    9   0.9% AGS3::ccInstance::CallScriptFunction(char const*, int, AGS3::RuntimeScriptValue const*)
+    9   0.9% AGS3::RuntimeScriptValue::DirectPtr()
+    9   0.9% AGS3::post_script_cleanup()
+    8   0.8% Common::VirtualMouse::pollEvent(Common::Event&)
+    8   0.8% scumm_stricmp(char const*, char const*)
+    8   0.8% Common::BaseString<char>::hash() const
+    7   0.7% AGS::EventsManager::pollEvents()
+    7   0.7% AGS3::AGS::Shared::GUIMain::IsInteractableAt(int, int) const
+    7   0.7% AGS3::room_to_mask_coord(int)
+    7   0.7% SdlEventSource::pollEvent(Common::Event&)
+    6   0.6% __sparc_get_pc_thunk.l7
+    6   0.6% virtual thunk to OSystem_SDL::getMillis(bool)
+    6   0.6% AGS3::ccGetObjectAddressAndManagerFromHandle(int, void*&, AGS3::IScriptObject*&)
+    6   0.6% AGS3::CharacterInfo::update_character_animating(int&, int&)
+    6   0.6% SdlEventSource::finishSimulatedMouseClicks()
+    5   0.5% AGS3::BITMAP::BITMAP(Graphics::ManagedSurface*)
+    5   0.5% AGS3::BITMAP::DrawInnerArgs::DrawInnerArgs(AGS3::BITMAP*, AGS3::BITMAP const*, Common::Rect const&, Common::Rect const&, bool, int, bool, bool, int, int, int, bool)
+    5   0.5% AGS3::AudioChans::GetChannelIfPlaying(int)
+    5   0.5% AGS3::CharacterInfo::UpdateMoveAndAnim(int&, AGS3::CharacterExtras*, Std::vector<int>&)
+    5   0.5% Common::ConfigManager::hasKey(Common::String const&) const

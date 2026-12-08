@@ -1,0 +1,32 @@
+{
+  "test": "physical SS4 EOB1 current clean build",
+  "binary_sha256": "02a502de16199a4a67f2c8aa78716b150ff5f50582e36ce177108efce804d466",
+  "binary_posix_cksum": 2691457558,
+  "binary_size": 30530064,
+  "source_commit": "c0edb7c",
+  "recipe_integration": "local pending commit; clean configure, compile and install passed",
+  "deployment": "/export/home/developer/scummvm-current-eob-test-20261029",
+  "scale": 2,
+  "native_game_resolution": "320x200",
+  "midi_device": "/dev/bppmidi0",
+  "config_and_saves": "isolated copies; originals preserved",
+  "status": "EOB1 running on physical SS4; user visual/gameplay assessment pending",
+  "binary_transfer_verified": true,
+  "ldd_all_dependencies_resolved": true,
+  "console_protection": "existing run-tcx-scummvm wrapper; sysmsg redirection and ttymon suspend/restore",
+  "preflight": {
+    "timings": "match stock 1152x900 baseline",
+    "misc": "0x00000790",
+    "required_masked_control": "0x03000000",
+    "FBIOSVIDEO_ON": "succeeded but did not change misc to required baseline"
+  },
+  "next": "await physical keyboard/mouse wake, recheck read-only state, retry guardian",
+  "guardian_pid": 3004,
+  "game_pid": 3005,
+  "display": "640x480",
+  "content": "640x400 centered at y=40",
+  "baseline_period_us": 15151.045,
+  "mode_period_us": 13343.318,
+  "guardian_fix": "accept observed awake 0x400 baseline alongside previous 0x03000000; retain timing/rate verification and exact control restoration",
+  "console_protection_verified": true
+}

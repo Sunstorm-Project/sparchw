@@ -1,0 +1,7 @@
+
+  PID S COMMAND
+  324 T /usr/lib/saf/ttymon -g -h -p sparc-host console login:  -T sun -d /dev/console -l
+  229 S /usr/sbin/syslogd
+Oct 28 21:42:12 sparc-host syslogd: line 24: WARNING: loghost could not be resolved
+Oct 28 21:42:20 sparc-host su: 'su root' succeeded for developer on /dev/pts/0
+

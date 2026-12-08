@@ -1,0 +1,39 @@
+visible_rom1024_timing counter_gap last=170 line=168; restart capture
+visible_rom1024_timing counter_gap last=358 line=356; restart capture
+visible_rom1024_timing intervals=11 period_us=16670.636 expected_us=16670.879
+coded_source_rows_verified=760 sync_active_during_switch=1
+VISIBLE CODED ROWS: 1024x768 stride1024, redundant source-row IDs at left; restoration after180seconds.
+visible_rom1024_restored intervals=11 period_us=15149.091 expected_us=15150.364
+visible_trial=RESTORED
+coded_sync_exit=0
+reg9+0x000=0x00200000
+reg9+0x040=0x300b129b
+reg9+0x080=0xffffffff
+reg9+0x09c=0x0000026e
+reg9+0x0a0=0x00000005
+reg9+0x0a4=0x00000015
+reg9+0x0a8=0x0000005d
+reg9+0x0ac=0x00000173
+reg9+0x0b0=0x0000017d
+reg9+0x0c0=0x00000001
+reg9+0x0c4=0x00000009
+reg9+0x0c8=0x00000024
+reg9+0x0cc=0x000003a8
+reg9+0x818=0x030000d0
+linecount_sample[0]=0x00000032
+linecount_sample[1]=0x0000004a
+linecount_sample[2]=0x00000061
+linecount_sample[3]=0x00000078
+linecount_sample[4]=0x0000008e
+linecount_sample[5]=0x000000a5
+linecount_sample[6]=0x000000be
+linecount_sample[7]=0x000000fa
+linecount_sample[8]=0x00000111
+linecount_sample[9]=0x00000128
+linecount_sample[10]=0x0000013f
+linecount_sample[11]=0x00000184
+linecount_sample[12]=0x0000019e
+linecount_sample[13]=0x000001b6
+linecount_sample[14]=0x000001cd
+linecount_sample[15]=0x000001e4
+Snapshot complete. Active FS/PLL contents and runtime switching are not established by this read-only result.

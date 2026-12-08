@@ -1,0 +1,21 @@
+{
+  "duration_seconds": 15.008,
+  "presentation_calls": 556,
+  "presentation_calls_per_second": 37.04787186833689,
+  "cpu_percent": 98.48372601279318,
+  "main_lwp_user_percent": 95.09,
+  "main_lwp_system_percent": 0.6,
+  "audio_lwp_user_percent": 2.6,
+  "audio_lwp_system_percent": 0.2,
+  "major_faults": 0,
+  "disk_input_blocks": 0,
+  "hardware_mode": [
+    640,
+    480
+  ],
+  "game_resolution": [
+    320,
+    200
+  ],
+  "scale": 1
+}

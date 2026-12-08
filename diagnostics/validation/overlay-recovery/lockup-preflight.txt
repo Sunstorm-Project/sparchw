@@ -1,0 +1,21 @@
+
+Wed Oct 28 23:33:07 CST 2026
+ 1510  0.0        0:00 /bin/ksh ./bin/run-tcx-scummvm --config=/export/home/developer/tcx-scummvm-test/sq
+ 1527  0.0        0:01 /export/home/developer/tcx-scummvm-test/bin/tcx-mode-run -- /export/home/developer/tc
+ 1528 27.5        6:21 /export/home/developer/tcx-scummvm-test/bin/scummvm --config=/export/home/developer/t
+sparcfb: 25.0 fps | lut=1347ms scale=0ms blit=237ms driver=1584ms scummvm=2414ms
+WARNING: bypass: calls=100 blits=4ms updates=3054ms!
+WARNING: surface: calls=100 rects=200 total=3548ms blits=0ms scale=9ms post=478ms present=3061ms!
+SDL_audio: cb avg=430us max=122us over50ms=0/50 (data_len=4096)
+sparcfb: 24.8 fps | lut=1311ms scale=0ms blit=233ms driver=1545ms scummvm=2494ms
+WARNING: bypass: calls=100 blits=1ms updates=3103ms!
+WARNING: surface: calls=100 rects=200 total=3592ms blits=0ms scale=14ms post=471ms present=3107ms!
+SDL_audio: cb avg=427us max=123us over50ms=0/50 (data_len=4096)
+sparcfb: 25.2 fps | lut=1316ms scale=0ms blit=233ms driver=1549ms scummvm=2420ms
+WARNING: bypass: calls=100 blits=4ms updates=3028ms!
+WARNING: surface: calls=100 rects=200 total=3530ms blits=1ms scale=10ms post=480ms present=3039ms!
+SDL_audio: cb avg=425us max=132us over50ms=0/50 (data_len=4096)
+sparcfb: 21.4 fps | lut=1879ms scale=0ms blit=241ms driver=2121ms scummvm=2544ms
+WARNING: bypass: calls=100 blits=6ms updates=3571ms!
+WARNING: surface: calls=100 rects=200 total=4064ms blits=2ms scale=16ms post=465ms present=3581ms!
+

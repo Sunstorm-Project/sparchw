@@ -1,0 +1,42 @@
+visible_rom1024_timing counter_gap last=738 line=4; restart capture
+visible_rom1024_timing counter_gap last=504 line=114; restart capture
+visible_rom1024_timing counter_gap last=414 line=161; restart capture
+visible_rom1024_timing counter_gap last=787 line=439; restart capture
+visible_rom1024_timing counter_gap last=251 line=121; restart capture
+visible_rom1024_timing counter_gap last=735 line=500; restart capture
+visible_rom1024_timing intervals=11 period_us=16669.545 expected_us=16670.879
+VISIBLE ROM WRITE ORDER: 1024x768 at stride1024, 32px checkerboard and 4px border; automatic restoration after180seconds.
+visible_rom1024_restored intervals=11 period_us=15151.455 expected_us=15150.364
+visible_trial=RESTORED
+rom_order_exit=0
+reg9+0x000=0x00200000
+reg9+0x040=0x300b129b
+reg9+0x080=0xffffffff
+reg9+0x09c=0x00000250
+reg9+0x0a0=0x00000005
+reg9+0x0a4=0x00000015
+reg9+0x0a8=0x0000005d
+reg9+0x0ac=0x00000173
+reg9+0x0b0=0x0000017d
+reg9+0x0c0=0x00000001
+reg9+0x0c4=0x00000009
+reg9+0x0c8=0x00000024
+reg9+0x0cc=0x000003a8
+reg9+0x818=0x03000090
+linecount_sample[0]=0x0000034d
+linecount_sample[1]=0x00000364
+linecount_sample[2]=0x0000037c
+linecount_sample[3]=0x00000394
+linecount_sample[4]=0x00000003
+linecount_sample[5]=0x0000001c
+linecount_sample[6]=0x00000034
+linecount_sample[7]=0x0000004c
+linecount_sample[8]=0x00000065
+linecount_sample[9]=0x0000007d
+linecount_sample[10]=0x00000096
+linecount_sample[11]=0x000000b5
+linecount_sample[12]=0x000000ce
+linecount_sample[13]=0x00000116
+linecount_sample[14]=0x00000130
+linecount_sample[15]=0x00000149
+Snapshot complete. Active FS/PLL contents and runtime switching are not established by this read-only result.

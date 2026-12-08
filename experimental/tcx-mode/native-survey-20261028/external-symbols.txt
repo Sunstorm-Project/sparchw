@@ -1,0 +1,20 @@
+ 
+4027349704 T cmn_err
+4026962144 T ddi_copyin
+4026962208 T ddi_copyout
+4027588828 T ddi_create_minor_node
+4027585288 T ddi_find_devinfo
+4027582832 T ddi_get_driver_private
+4027567392 T ddi_map_regs
+4027573532 T ddi_prop_op
+4027589120 T ddi_remove_minor_node
+4027585372 T ddi_report_dev
+4027190528 T drv_priv
+4029140192 D mod_driverops
+4027761480 T mod_info
+4027761100 T mod_install
+4027761276 T mod_remove
+4027586876 T nochpoll
+4027565648 T nodev
+4027565680 T nulldev
+

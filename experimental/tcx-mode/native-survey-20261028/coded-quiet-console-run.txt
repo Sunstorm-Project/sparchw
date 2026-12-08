@@ -1,0 +1,12 @@
+ 
+visible_rom1024_timing counter_gap last=642 line=640; restart capture
+visible_rom1024_timing counter_gap last=640 line=118; restart capture
+visible_rom1024_timing counter_gap last=489 line=18; restart capture
+visible_rom1024_timing intervals=11 period_us=16669.636 expected_us=16670.879
+coded_source_rows_verified=760 sync_active_during_switch=1
+VISIBLE CODED ROWS: 1024x768 stride1024, redundant source-row IDs at left; restoration after180seconds.
+end_pattern_integrity width=1024 height=768 changed_bytes=0 changed_active_rows=0 first_offset=0 last_offset=0
+visible_rom1024_restored intervals=11 period_us=15148.636 expected_us=15150.364
+visible_trial=RESTORED
+trial_exit=0
+

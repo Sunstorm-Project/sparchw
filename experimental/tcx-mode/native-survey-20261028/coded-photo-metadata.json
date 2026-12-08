@@ -1,0 +1,48 @@
+{
+  "photo": "IMG_2677.jpeg (user attachment; not copied into repository)",
+  "preview_size": [
+    1824,
+    1368
+  ],
+  "full_image_size": [
+    4032,
+    3024
+  ],
+  "preview_corners": [
+    [
+      78,
+      211
+    ],
+    [
+      1536,
+      192
+    ],
+    [
+      1521,
+      1347
+    ],
+    [
+      109,
+      1349
+    ]
+  ],
+  "full_image_corners": [
+    [
+      172.42105263157896,
+      466.42105263157896
+    ],
+    [
+      3395.3684210526317,
+      424.42105263157896
+    ],
+    [
+      3362.2105263157896,
+      2977.5789473684213
+    ],
+    [
+      240.94736842105263,
+      2982.0
+    ]
+  ],
+  "caution": "Manually estimated visible image rectangle; not measured physical scanout coordinates."
+}

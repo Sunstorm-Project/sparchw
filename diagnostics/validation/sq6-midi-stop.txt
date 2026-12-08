@@ -1,0 +1,5 @@
+ 
+sparcfb-gfx-noX: initSize 640x480, scaled to 640x480 at offset (0,0)
+tcx-mode: 1152x900 period 15149.909us
+tcx-mode: final restoration complete
+

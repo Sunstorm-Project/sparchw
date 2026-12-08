@@ -1,0 +1,31 @@
+{
+  "original": {
+    "intervals": 11,
+    "period_us": 15150.091,
+    "expected_us": 15150.364
+  },
+  "slot10_baseline": {
+    "intervals": 11,
+    "period_us": 15150.636,
+    "expected_us": 15150.364
+  },
+  "slot2_original_timing": {
+    "intervals": 11,
+    "period_us": 35737.909,
+    "expected_us": 35739.32
+  },
+  "slot2_800x600": {
+    "intervals": 11,
+    "period_us": 16554.364,
+    "expected_us": 16554.151
+  },
+  "restored": {
+    "intervals": 11,
+    "period_us": 15149.0,
+    "expected_us": 15150.364
+  },
+  "800x600_refresh_hz": 60.40703224841497,
+  "slot2_pixel_mhz": 40.06001076211686,
+  "scope": "Physical FS10/FS2 selection and blanked800x600 timing proved. Serial PLL programming and visible output not tested. Original frequency/timing/misc restored.",
+  "binary_sha256": "17aa77a2ba5dc4cd91a96e2004a46661ce3e4016f4f7b16ed889d74583582d21"
+}

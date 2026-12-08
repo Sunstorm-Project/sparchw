@@ -1,0 +1,40 @@
+ 
+original intervals=11 period_us=15149.909 expected_us=15150.364
+serial_packet_43writes_us=429992
+custom126_original_timings intervals=11 period_us=113778.182 expected_us=113782.326
+serial_packet_43writes_us=429732
+restored intervals=11 period_us=15149.091 expected_us=15150.364
+blanked_pll126=PASS
+trial_exit=0
+reg9+0x000=0x00200000
+reg9+0x040=0x300b129b
+reg9+0x080=0xffffffff
+reg9+0x09c=0x00000061
+reg9+0x0a0=0x00000005
+reg9+0x0a4=0x00000015
+reg9+0x0a8=0x0000005d
+reg9+0x0ac=0x00000173
+reg9+0x0b0=0x0000017d
+reg9+0x0c0=0x00000001
+reg9+0x0c4=0x00000009
+reg9+0x0c8=0x00000024
+reg9+0x0cc=0x000003a8
+reg9+0x818=0x03000090
+linecount_sample[0]=0x000001a4
+linecount_sample[1]=0x000001bb
+linecount_sample[2]=0x000001d3
+linecount_sample[3]=0x0000020a
+linecount_sample[4]=0x00000224
+linecount_sample[5]=0x0000023b
+linecount_sample[6]=0x00000253
+linecount_sample[7]=0x0000026a
+linecount_sample[8]=0x000002a4
+linecount_sample[9]=0x000002bc
+linecount_sample[10]=0x000002d3
+linecount_sample[11]=0x000002f1
+linecount_sample[12]=0x00000309
+linecount_sample[13]=0x00000321
+linecount_sample[14]=0x0000036b
+linecount_sample[15]=0x00000386
+Snapshot complete. Active FS/PLL contents and runtime switching are not established by this read-only result.
+

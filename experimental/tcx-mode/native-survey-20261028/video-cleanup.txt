@@ -1,0 +1,34 @@
+ 
+video_cleanup before=0x00000790 after=0x00000390 video_off=YES
+reg9+0x000=0x00200000
+reg9+0x040=0x300b129b
+reg9+0x080=0xffffffff
+reg9+0x09c=0x000002fb
+reg9+0x0a0=0x00000005
+reg9+0x0a4=0x00000015
+reg9+0x0a8=0x0000005d
+reg9+0x0ac=0x00000173
+reg9+0x0b0=0x0000017d
+reg9+0x0c0=0x00000001
+reg9+0x0c4=0x00000009
+reg9+0x0c8=0x00000024
+reg9+0x0cc=0x000003a8
+reg9+0x818=0x00000390
+linecount_sample[0]=0x00000091
+linecount_sample[1]=0x000000cb
+linecount_sample[2]=0x000000e4
+linecount_sample[3]=0x000000fb
+linecount_sample[4]=0x00000113
+linecount_sample[5]=0x0000014a
+linecount_sample[6]=0x00000164
+linecount_sample[7]=0x0000017b
+linecount_sample[8]=0x00000193
+linecount_sample[9]=0x000001cb
+linecount_sample[10]=0x000001e3
+linecount_sample[11]=0x00000201
+linecount_sample[12]=0x00000219
+linecount_sample[13]=0x00000231
+linecount_sample[14]=0x0000026a
+linecount_sample[15]=0x00000284
+Snapshot complete. Active FS/PLL contents and runtime switching are not established by this read-only result.
+

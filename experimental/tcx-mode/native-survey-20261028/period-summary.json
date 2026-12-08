@@ -1,0 +1,12 @@
+{
+  "intervals": 22,
+  "mean_period_us": 15149.636363636364,
+  "median_period_us": 15151.0,
+  "minimum_us": 15127,
+  "maximum_us": 15168,
+  "refresh_hz": 66.00818501494184,
+  "htotal_pixels_from_rom": 1528,
+  "vtotal_lines_from_rom": 937,
+  "inferred_pixel_clock_hz": 94506294.78055279,
+  "scope": "Counter-derived, not electrical measurement; reader hit 12000-read cap at 23 wraps, exited 1, timings stable. 22 complete intervals available."
+}

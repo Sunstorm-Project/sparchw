@@ -1,0 +1,68 @@
+
+1528:   /export/home/developer/tcx-scummvm-test/bin/scummvm --config=/export/home
+  Current rlimit: 64 file descriptors
+   0: S_IFCHR mode:0666 dev:32,24 ino:276497 uid:0 gid:3 rdev:13,2
+      O_RDONLY|O_LARGEFILE
+   1: S_IFREG mode:0644 dev:32,15 ino:1036806 uid:0 gid:1 size:140326
+      O_WRONLY|O_LARGEFILE
+   2: S_IFREG mode:0644 dev:32,15 ino:1036806 uid:0 gid:1 size:140326
+      O_WRONLY|O_LARGEFILE
+   3: S_IFCHR mode:0600 dev:32,24 ino:307204 uid:0 gid:1 rdev:54,0
+      O_RDWR
+   4: S_IFCHR mode:0600 dev:32,24 ino:276715 uid:0 gid:3 rdev:60,0
+      O_RDWR
+   5: S_IFCHR mode:0600 dev:32,24 ino:276521 uid:0 gid:1 rdev:16,0
+      O_RDWR|O_NONBLOCK|O_SYNC
+   6: S_IFSOCK mode:0666 dev:174,0 ino:64870 uid:0 gid:0 size:0
+      O_RDWR
+   7: S_IFCHR mode:0600 dev:32,24 ino:276520 uid:0 gid:1 rdev:17,0
+      O_RDONLY|O_NONBLOCK
+   8: S_IFREG mode:0644 dev:32,15 ino:1935420 uid:1001 gid:10 size:98750
+      O_WRONLY|O_LARGEFILE
+   9: S_IFCHR mode:0600 dev:32,24 ino:307204 uid:0 gid:1 rdev:54,0
+      O_RDWR
+  10: S_IFCHR mode:0600 dev:32,24 ino:276715 uid:0 gid:3 rdev:60,0
+      O_RDWR
+  11: S_IFCHR mode:0000 dev:32,24 ino:8500 uid:0 gid:0 rdev:108,48
+      O_WRONLY
+  12: S_IFREG mode:0755 dev:32,15 ino:2856992 uid:1001 gid:10 size:6118
+      O_RDONLY|O_LARGEFILE
+  13: S_IFREG mode:0755 dev:32,15 ino:2857005 uid:1001 gid:10 size:2780
+      O_RDONLY|O_LARGEFILE
+  14: S_IFREG mode:0755 dev:32,15 ino:2856968 uid:1001 gid:10 size:435838311
+      O_RDONLY|O_LARGEFILE
+  15: S_IFREG mode:0755 dev:32,15 ino:2856995 uid:1001 gid:10 size:36011811
+      O_RDONLY|O_LARGEFILE
+  16: S_IFREG mode:0755 dev:32,15 ino:2856998 uid:1001 gid:10 size:41150806
+      O_RDONLY|O_LARGEFILE
+  17: S_IFREG mode:0644 dev:32,24 ino:614430 uid:0 gid:2 size:90274
+      O_RDONLY|O_LARGEFILE
+  18: S_IFREG mode:0644 dev:32,24 ino:614436 uid:0 gid:2 size:3315855
+      O_RDONLY|O_LARGEFILE
+  19: S_IFCHR mode:0600 dev:32,24 ino:307268 uid:0 gid:3 rdev:56,1
+      O_WRONLY|O_LARGEFILE
+second,user_percent,system_percent,trap_percent,major_faults,input_blocks,syscalls,io_bytes,presented_updates_per_sec
+1.002,69.84,9.98,0.00,2,0,279,49853,-1.000
+2.002,87.00,1.00,0.00,0,0,249,45110,-1.000
+3.002,89.02,0.00,0.00,0,0,233,45065,-1.000
+4.002,88.97,0.00,0.00,0,0,244,41002,-1.000
+5.002,89.00,0.00,0.00,0,0,243,45123,-1.000
+6.002,84.01,1.00,0.00,0,0,226,45056,-1.000
+7.002,89.02,0.00,0.00,0,0,242,45101,-1.000
+8.003,88.89,0.00,0.00,0,0,247,45089,-1.000
+9.002,88.11,0.00,0.00,0,0,242,41039,-1.000
+10.002,87.00,1.00,0.00,0,0,259,45511,-1.000
+11.002,84.97,0.00,0.00,0,0,227,45059,-1.000
+12.002,89.03,0.00,0.00,0,0,251,45119,-1.000
+13.002,89.00,0.00,0.00,0,0,240,40984,-1.000
+14.003,88.95,0.00,0.00,0,0,243,45120,-1.000
+15.002,88.02,1.00,0.00,0,0,245,45098,-1.000
+LWP,user_percent,system_percent,trap_percent
+0,0.00,0.00,0.00
+1,86.52,0.20,0.00
+2,0.00,0.00,0.00
+3,0.20,0.73,0.00
+4,0.00,0.00,0.00
+5,0.00,0.00,0.00
+6,0.00,0.00,0.00
+

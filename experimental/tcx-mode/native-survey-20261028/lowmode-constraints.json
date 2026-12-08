@@ -1,0 +1,31 @@
+{
+  "status": "Arithmetic only. Does not prove TCX lacks scanline repeat.",
+  "modes": [
+    {
+      "width": 320,
+      "height": 200,
+      "pixel_mhz": 12.583114232078202,
+      "h_total": 400,
+      "compact_v_total": 224,
+      "h_khz": 31.457785580195505,
+      "without_repeat_hz": 140.43654276872994,
+      "with_2x_repeat_hz": 70.21827138436497,
+      "minimum_total_at_31khz_75hz": 414,
+      "minimum_blank_lines_without_repeat": 214,
+      "repeat_control_established": false
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "pixel_mhz": 12.583114232078202,
+      "h_total": 400,
+      "compact_v_total": 262,
+      "h_khz": 31.457785580195505,
+      "without_repeat_hz": 120.06788389387597,
+      "with_2x_repeat_hz": 60.033941946937986,
+      "minimum_total_at_31khz_75hz": 414,
+      "minimum_blank_lines_without_repeat": 174,
+      "repeat_control_established": false
+    }
+  ]
+}

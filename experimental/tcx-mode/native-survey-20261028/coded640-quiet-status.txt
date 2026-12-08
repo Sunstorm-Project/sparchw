@@ -1,0 +1,3 @@
+visible640_timing intervals=11 period_us=13344.045 expected_us=13343.445
+coded_source_rows_verified=472 sync_active_during_switch=1
+VISIBLE CODED ROWS: 640x480 stride640, redundant source-row IDs at left; restoration after180seconds.

@@ -1,0 +1,35 @@
+tcx-mode: 1152x900 period 15149.136us
+Using configuration file: /export/home/developer/tcx-scummvm-test/sq6.ini
+Debuglevel (from command line): 1
+Using SDL Video Driver "sparcfb"
+WARNING: sparcfb-gfx-noX: sparc_fb_init OK, fb=1152x900, depth=8, linebytes=1152, fb_size=1048576, have_dac=1, scale=1!
+Using SDL Audio Driver "audio"
+Output sample rate: 11025 Hz
+Output buffer size: 1024 samples
+Output channels: 2
+sst_getMillis: SST_GETMILLIS_DIV=1 epoch=6358
+tcx-mode: 640x480 period 13346.000us
+sparcfb-gfx-noX: initSize 320x200, scaled to 320x200 at offset (160,140)
+HardwareInput with ID 'JOY_START' not known
+HardwareInput with ID 'JOY_LEFT_STICK_Y-' not known
+HardwareInput with ID 'JOY_LEFT_STICK_Y+' not known
+HardwareInput with ID 'JOY_LEFT_STICK_X-' not known
+HardwareInput with ID 'JOY_LEFT_STICK_X+' not known
+HardwareInput with ID 'JOY_RIGHT_SHOULDER' not known
+CPU extensions:
+SSE2(not supported) AVX2(not supported) NEON(not supported)
+User picked target 'sq6' (engine ID 'sci', game ID 'sq6')...
+Running Space Quest 6: The Spinal Frontier (DOS/English)
+resource.000: c4259ab7355aead07773397b1052827d, 41150806 bytes.
+resource.map: 6dddfa3a8f3a3a513ec9dfdfae955005, 10528 bytes.
+WARNING: SearchSet::add: archive '/opt/sst/share/scummvm' already present!
+HardwareInput with ID 'JOY_A' not known
+HardwareInput with ID 'JOY_B' not known
+HardwareInput with ID 'JOY_LEFT_SHOULDER' not known
+HardwareInput with ID 'JOY_Y' not known
+HardwareInput with ID 'JOY_X' not known
+HardwareInput with ID 'JOY_UP' not known
+HardwareInput with ID 'JOY_DOWN' not known
+HardwareInput with ID 'JOY_LEFT' not known
+HardwareInput with ID 'JOY_RIGHT' not known
+Setting 320 x 200 -> 320 x 200 -- 1

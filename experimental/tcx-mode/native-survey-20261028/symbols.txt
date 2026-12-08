@@ -1,0 +1,13 @@
+ 
+4121749576 t kva_rw_attach
+4121791168 d kva_rw_cb_ops
+4121749900 t kva_rw_close
+4121749732 t kva_rw_detach
+4121791368 d kva_rw_dip
+4121752236 t kva_rw_getinfo
+4121749940 t kva_rw_ioctl
+4121749820 t kva_rw_open
+4121791240 d kva_rw_ops
+-rwxr-xr-x   1 root     sys        19300 Aug 11  1998 /platform/sun4m/kernel/drv/tcx
+-r-xr-xr-x   1 bin      bin        16908 Oct  6  1998 /usr/bin/dd
+

@@ -1,0 +1,36 @@
+[
+  {
+    "token": "0x890",
+    "strings": [
+      "|FB-ID  |0|0|0|0|REV    |0|0|0|0|R|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|",
+      "|3,2,1,0| | | | |3,2,1,0| | | | |S| | | | | | | | | | | | | | | |",
+      "|       | | | | |       | | | | |T| | | | | | | | | | | | | | | |"
+    ]
+  },
+  {
+    "token": "0x892",
+    "strings": [
+      "|Z|Z|Z|Z|V|H|D|D|Z|Z|Z|Z|Z|Z|Z|Z|Z|Z|Z|Z|Z|E|H|V|E|V|E|V|Z|Z|Z|Z|",
+      "|E|E|E|E|S|S|-|-|E|E|E|E|E|E|E|E|E|E|E|E|E|N|S|S|N|B|N|B|E|E|E|E|",
+      "|R|R|R|R|-|-|V|H|R|R|R|R|R|R|R|R|R|R|R|R|R|-| | |-| |-|I|R|R|R|R|",
+      "|O|O|O|O|L|L|S|S|O|O|O|O|O|O|O|O|O|O|O|O|O|V| | |S| |V| |O|O|O|O|",
+      "| | | | | | | | | | | | | | | | | | | | | | | | | | |B| | | | | |",
+      "| | | | | | | | | | | | | | | | | | | | | | | | | | |I| | | | | |",
+      "|Z|Z|E|S|V|H|D|D|Z|Z|Z|Z|Z|Z|Z|Z|Z|Z|Z|Z|Z|E|H|V|E|V|E|V|Z|Z|Z|Z|",
+      "|E|E|N|E|S|S|-|-|E|E|E|E|E|E|E|E|E|E|E|E|E|N|S|S|N|B|N|B|E|E|E|E|",
+      "|R|R|-|I|-|-|V|H|R|R|R|R|R|R|R|R|R|R|R|R|R|-| | |-| |-|I|R|R|R|R|",
+      "|O|O|S| |L|L|S|S|O|O|O|O|O|O|O|O|O|O|O|O|O|V| | |S| |V| |O|O|O|O|",
+      "| | |E| | | | | | | | | | | | | | | | | | | | | | | |B| | | | | |",
+      "| | |I| | | | | | | | | | | | | | | | | | | | | | | |I| | | | | |"
+    ]
+  },
+  {
+    "token": "0x894",
+    "strings": [
+      "|E|Z|PWR|FB |Z|Z|Z|Z|Z|Z|D|D|S|S|S|D|E|E|Refresh_Period(B:0)    |",
+      "|-|E|ON |SIZ|E|E|E|E|E|E|W|R|-|-|I|E|S|R|                       |",
+      "|R|R|RST|1,0|R|R|R|R|R|R|W|W|V|H|Z|L|C|F|                       |",
+      "|E|O|1,0|   |O|O|O|O|O|O|S|S|S|S|E|A|K|R|                       |"
+    ]
+  }
+]

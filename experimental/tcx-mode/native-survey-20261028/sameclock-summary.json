@@ -1,0 +1,61 @@
+{
+  "before": {
+    "wraps": 12,
+    "complete_intervals": 11,
+    "intervals_us": [
+      15148,
+      15170,
+      15141,
+      15143,
+      15166,
+      15152,
+      15129,
+      15162,
+      15156,
+      15151,
+      15143
+    ],
+    "mean_us": 15151.0
+  },
+  "changed": {
+    "wraps": 12,
+    "complete_intervals": 11,
+    "intervals_us": [
+      11886,
+      11880,
+      11885,
+      11883,
+      11890,
+      11863,
+      11887,
+      11883,
+      11877,
+      11888,
+      11885
+    ],
+    "mean_us": 11882.454545454546
+  },
+  "restored": {
+    "wraps": 12,
+    "complete_intervals": 11,
+    "intervals_us": [
+      15155,
+      15151,
+      15150,
+      15143,
+      15154,
+      15146,
+      15141,
+      15164,
+      15141,
+      15143,
+      15166
+    ],
+    "mean_us": 15150.363636363636
+  },
+  "expected_period_ratio": 0.7842758720881503,
+  "observed_period_ratio": 0.7842686651346146,
+  "changed_refresh_hz": 84.15769622131944,
+  "binary_sha256": "02f393dc3b6136bd89b2d192c99d020efb26a23decb195573a030f2cd06c0d92",
+  "scope": "Physical same-clock 1024x800 timing and restoration passed; video remained blanked. No clock port, geometry, VRAM, mapping or reboot changes."
+}

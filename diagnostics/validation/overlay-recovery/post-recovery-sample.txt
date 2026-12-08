@@ -1,0 +1,74 @@
+
+1528:   /export/home/developer/tcx-scummvm-test/bin/scummvm --config=/export/home
+-----------------  lwp# 1 / thread# 1  --------------------
+ eeed9430 _read    (1bd5ca0, efffd750, eeef5f84, efffffaf, 1bc7610, 1be6b50) + c
+ ef4561d8 SPARCFB_PumpEvents (ef581d34, 1e0, 280, ef581d38, 1, 1bd5b98) + 4c4
+ ef48cb64 SDL_PumpEventsInternal (1, 262bb7, 0, 12edb, 0, 1bd5740) + 30
+ ef48cf20 SDL_WaitEventTimeout_REAL (efffd9a8, 0, 0, 28, 1bd5740, 1) + 2e4
+ ef47fa78 SDL_PollEvent (efffd9a8, 18ee0b4, 105bf48, 2, 0, ffffffff) + 20
+ 01093378 _ZN14SdlEventSource9pollEventERN6Common5EventE (0, efffda4c, 1bc1918, fc00, efffd9a8, 1be0ec0) + cc
+ 013e3e8c _ZN6Common15EventDispatcher8dispatchEv (1be19fc, efffda4c, 1014, efffda44, 262bb7, 1bc1400) + b0
+ 01060990 _ZN19DefaultEventManager9pollEventERN6Common5EventE (1be19f8, efffde8c, 294cf8, fc00, 262bb7, 1940db8) + 4
+ 00f952b4 _ZN3GUI10GuiManager7runLoopEv (1e4e2a0, f83558, 2400, efffde8c, 25e95a8, 1be19f8) + 15c
+ 00f8d654 _ZN3GUI6Dialog8runModalEv (25e95a8, 25e94f8, 2400, efffdeec, 25e9460, 1e4e2a0) + 78
+ 00fefafc _ZN3GUI19SaveLoadChooserGrid17selectDescriptionEv (0, ff5ead30, 1bc4b14, 1bd69d0, 25e94f8, 25e95a8) + 24
+ 00fefbc0 _ZN3GUI19SaveLoadChooserGrid9runInternEv (1, 6, f, ff331c, 1, 25e9460) + 8c
+ 00fec7c8 _ZN3GUI21SaveLoadChooserDialog3runERKN6Common6StringEPK10MetaEngine (25e9460, 1bd41f8, 1bc7430, fe8e54, f62b0728, 1) + e4
+ 00fe9084 _ZN3GUI15SaveLoadChooser31runModalWithMetaEngineAndTargetEPK10MetaEngineRKN6Common6StringE (9c00, 1bc7430, 1bd41f8, 1bca4a8, efffe0f0, efffe310) + 80
+ 00ac2d28 _ZNK3Sci14GuestAdditions14runSaveRestoreEbRN6Common6StringEi (efffe190, 1, efffe490, 1c28414, 3c5000, efffe310) + 11c
+ 00ac2fec _ZNK3Sci14GuestAdditions14runSaveRestoreEbNS_5reg_tEi (1d66368, 1, efffe510, ffffffff, efffe490, eee85804) + 38
+ 00ac31f8 _ZNK3Sci14GuestAdditions24promptSaveRestoreDefaultEPNS_11EngineStateEiPNS_5reg_tE (1d66368, 1dd12a8, 1, 1f86688, 3f, efffe678) + 4c
+ 00ac3e88 _ZNK3Sci14GuestAdditions16kScummVMSaveLoadEPNS_11EngineStateEiPNS_5reg_tE (1d66368, 1dd12a8, 1, 1f86688, 1, efffe678) + 60
+ 00adc59c _ZN3Sci16kScummVMSaveLoadEPNS_11EngineStateEiPNS_5reg_tE (1dd12a8, 1, 1f86688, 1, 1f8668c, efffe678) + 38
+ 00b4b1cc _ZN3Sci6run_vmEPNS_11EngineStateE (1dd12a8, 251bfd8, 251bda0, 1baf440, 251bda0, 1bad2e0) + 2674
+ 00ab7c40 _ZN3Sci9SciEngine7runGameEv (1d33990, 1, 27c000, 5, 1c27ee0, 293800) + 9c
+ 00ab8928 _ZN3Sci9SciEngine3runEv (1d33990, efffe8b0, ab7b8c, 1bc4b14, efffe830, 1bca4a8) + 6ac
+ 0003b7dc _ZL7runGamePK6PluginR7OSystemRK12DetectedGamePKv (efffea90, 1bca3f8, effff1d8, 1d335d0, 1bc4b14, efffeab0) + 7e4
+ 0003f298 scummvm_main (efffee10, efffee0c, 1bca3f8, efffee8c, 1bc4b14, effff1d8) + 2e80
+ 0001cce8 main     (4, effffa3c, effffa50, eeef5f84, 1bca3f8, 1bca398) + b0
+ 0001cd70 ???????? (0, 0, 0, 0, 0, 0)
+ 00000000 ???????? (0, 0, 0, 0, 0, 0)
+-----------------  lwp# 2 / thread# 2  --------------------
+ eeed9960 signotifywait ()
+ eeb6f7b0 _dynamiclwps (eeb8cb24, 3, 2, 0, eeef5f84, eeef5f84) + 24
+ eeed4cd4 thr_errnop (0, 0, 0, 0, 0, 0) + 24
+-----------------  lwp# 3 / thread# 5  --------------------
+ eeed69ec nanosleep (ee743bd8, ee743bd0)
+ eeb7b1a8 _ti__nanosleep (f4240, be923, 11ddb48, 0, ee743bd0, ee743bd8) + 34
+ ef546640 SDL_SemWaitTimeout_REAL (1bde588, 32, 0, 12edb, 0, 262bbe) + 8c
+ ef4e0728 SDL_TimerThread (ef596c18, 0, ef596cb8, ef596ca8, 1bd5314, 32) + 21c
+ ef4e0054 SDL_RunThread (1be7298, 0, 0, 0, ef596c18, ef4e050c) + 24
+ ef545f50 RunThread (0, ef174d60, 1, eeb99894, 0, ee642dc0) + 8
+ eeb7bdf8 _thread_start (1be7298, 0, 0, 0, 0, 0) + 40
+-----------------  lwp# 4 / thread# 4  --------------------
+ eeed69ec nanosleep (ee844b40, ee844b38)
+ eeb7b1a8 _ti__nanosleep (1312d00, 40844101, ee844bac, 0, ee844b38, ee844b40) + 34
+ ef547684 SUNAUDIO_WaitDevice (1be4288, 1be4330, ac44, 40844101, 2b11, 800) + 19c
+ ef45cf38 SDL_RunAudio (1be42c0, ef581da8, 1be4330, 0, ef59589c, 1be4288) + 144
+ ef4e0054 SDL_RunThread (1be6340, 0, 0, 0, efffe848, ef45cdf4) + 24
+ ef545f50 RunThread (0, ee945d60, 1, eeb99894, 0, ee945dc0) + 8
+ eeb7bdf8 _thread_start (1be6340, 0, 0, 0, 0, 0) + 40
+-----------------  lwp# 5 / thread# 3  --------------------
+ eeed9f90 lwp_sema_wait (eea46e78)
+ eeb6b310 _park    (eea46dc0, eea46e78, 0, 1, eeb8d8b8, 0) + 10c
+ eeb6afd8 _swtch   (5, eeb8cb24, eea46e54, eea46e50, eea46e4c, eea46e48) + 3b4
+ eeb6e8ac _reap_wait (eeb91500, eeb94438, 0, 0, 0, 0) + 34
+ eeb6e628 _reaper  (eeb8cb24, eeb91500, eeb8d948, 1bc69c0, 1, 4400080) + 34
+ eeb7bdf8 _thread_start (0, 0, 0, 0, 0, 0) + 40
+-----------------  lwp# 6  --------------------------------
+ eeed7538 door     (0, 0, 0, 0, ee541d60, 4)
+ eeb6bef4 _lwp_start (0, 0, 0, 0, 0, 0) + 14
+01c27338 00000280 640
+01c2733c 000001e0 480
+ef581d34 0000005b 91
+ef581d38 000000ba 186
+WARNING: surface: calls=100 rects=200 total=8480ms blits=0ms scale=16ms post=476ms present=7988ms!
+SDL_audio: cb avg=220us max=125us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=220us max=9157us over50ms=0/50 (data_len=4096)
+sparcfb: 11.0 fps | lut=6400ms scale=0ms blit=1267ms driver=7668ms scummvm=1461ms
+WARNING: bypass: calls=100 blits=0ms updates=7758ms!
+WARNING: surface: calls=100 rects=200 total=8258ms blits=1ms scale=10ms post=485ms present=7762ms!
+SDL_audio: cb avg=220us max=123us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=220us max=123us over50ms=0/50 (data_len=4096)
+total 0
+

@@ -1,0 +1,37 @@
+ 
+skywarp
+SunOS skywarp 5.7 Generic_106541-42 sun4m sparc SUNW,SPARCstation-4
+Wed Oct 28 18:49:15 CST 2026
+uid=0(root) gid=1(other)
+    root 29880 29877  1 18:49:14 pts/0    0:00 sh -c sh /tmp/tcx-preflight-readonly.sh; hq_result=$?; /usr/bin/printf '\nHQ_DO
+    root 29887 29881  1 18:49:15 pts/0    0:00 /usr/bin/egrep Xsun|scummvm|tcx|kva_rw
+    root 29881 29880  1 18:49:14 pts/0    0:00 sh /tmp/tcx-preflight-readonly.sh
+ 42 f5b0e7cc   2e72  54   1  tcx (tcx driver v6.2)
+ 96 f5ace7c4    d32  60   1  kva_rw (KVA read/write helper v1.0)
+/kernel/drv/tcx: No such file or directory
+crw-------   1 root     sys       60,  0 Apr  6  2026 /devices/pseudo/kva_rw@0:kva_rw
+-rw-r--r--   1 root     other       6568 Apr 29  2026 /kernel/drv/kva_rw
+3466055398      6568    /kernel/drv/kva_rw
+cksum: input file "/kernel/drv/tcx": No such file or directory
+            SUNW,tcx, instance #0
+                Driver properties:
+                    name <pm_norm_pwr> length <8>
+                        value <0x00000001000000ff>.
+                    name <pm_timestamp> length <8>
+                        value <0x000000006a4c15af>.
+                Register Specifications:
+                    Bus Type=0x2, Address=0x800000, Size=0x100000
+                    Bus Type=0x2, Address=0x2000000, Size=0x0
+                    Bus Type=0x2, Address=0x4000000, Size=0x800000
+                    Bus Type=0x2, Address=0x6000000, Size=0x800000
+                    Bus Type=0x2, Address=0xa000000, Size=0x0
+                    Bus Type=0x2, Address=0xc000000, Size=0x0
+                    Bus Type=0x2, Address=0xe000000, Size=0x0
+                    Bus Type=0x2, Address=0x700000, Size=0x1000
+                    Bus Type=0x2, Address=0x200000, Size=0x4
+                    Bus Type=0x2, Address=0x300000, Size=0x81c
+                    Bus Type=0x2, Address=0x0, Size=0x10000
+                    Bus Type=0x2, Address=0x240000, Size=0x4
+                    Bus Type=0x2, Address=0x280000, Size=0x1
+                Interrupt Specifications:
+                    Interrupt Priority=0x39 (ipl 9)

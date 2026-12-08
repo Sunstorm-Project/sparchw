@@ -1,0 +1,8 @@
+ 
+preopen_timing intervals=11 period_us=15149.136 expected_us=15150.364
+coded_source_rows_verified=892 no_clock_or_timing_writes=yes
+VISIBLE CODED ROWS: 1152x900 stride1152, redundant source-row IDs at left; restoration after180seconds.
+baseline_restored intervals=11 period_us=15151.000 expected_us=15150.364
+visible_trial=RESTORED
+coded_baseline_exit=0
+

@@ -1,0 +1,40 @@
+ 
+reg9+0x000=0x00200000
+reg9+0x040=0x300b129b
+reg9+0x080=0xffffffff
+reg9+0x09c=0x00000350
+reg9+0x0a0=0x00000005
+reg9+0x0a4=0x00000015
+reg9+0x0a8=0x0000005d
+reg9+0x0ac=0x00000173
+reg9+0x0b0=0x0000017d
+reg9+0x0c0=0x00000001
+reg9+0x0c4=0x00000009
+reg9+0x0c8=0x00000024
+reg9+0x0cc=0x000003a8
+reg9+0x818=0x03000090
+counter_period_units=microseconds; timestamps bracket each read; no clock port accessed
+wrap=1 interval_us=15153 read_start_us=26145 read_end_us=26165 line=0 previous_line=936
+wrap=2 interval_us=15145 read_start_us=41290 read_end_us=41310 line=0 previous_line=935
+wrap=3 interval_us=15145 read_start_us=56435 read_end_us=56455 line=0 previous_line=935
+wrap=4 interval_us=15163 read_start_us=71598 read_end_us=71618 line=1 previous_line=936
+wrap=5 interval_us=15142 read_start_us=86740 read_end_us=86760 line=0 previous_line=935
+wrap=6 interval_us=15152 read_start_us=101892 read_end_us=101912 line=0 previous_line=936
+wrap=7 interval_us=15147 read_start_us=117039 read_end_us=117059 line=0 previous_line=935
+wrap=8 interval_us=15163 read_start_us=132202 read_end_us=132222 line=1 previous_line=936
+wrap=9 interval_us=15144 read_start_us=147346 read_end_us=147366 line=1 previous_line=936
+wrap=10 interval_us=15150 read_start_us=162496 read_end_us=162516 line=1 previous_line=936
+wrap=11 interval_us=15153 read_start_us=177649 read_end_us=177669 line=1 previous_line=936
+wrap=12 interval_us=15142 read_start_us=192791 read_end_us=192810 line=0 previous_line=936
+wrap=13 interval_us=15155 read_start_us=207946 read_end_us=207966 line=1 previous_line=936
+wrap=14 interval_us=15134 read_start_us=223080 read_end_us=223100 line=0 previous_line=935
+wrap=15 interval_us=15160 read_start_us=238240 read_end_us=238260 line=0 previous_line=936
+wrap=16 interval_us=15145 read_start_us=253385 read_end_us=253405 line=0 previous_line=935
+wrap=17 interval_us=15157 read_start_us=268542 read_end_us=268562 line=0 previous_line=936
+wrap=18 interval_us=15137 read_start_us=283679 read_end_us=283699 line=0 previous_line=935
+wrap=19 interval_us=15154 read_start_us=298833 read_end_us=298853 line=0 previous_line=935
+wrap=20 interval_us=15168 read_start_us=314001 read_end_us=314021 line=1 previous_line=936
+wrap=21 interval_us=15127 read_start_us=329128 read_end_us=329148 line=0 previous_line=935
+wrap=22 interval_us=15156 read_start_us=344284 read_end_us=344305 line=0 previous_line=935
+measurement_reads=12000 wraps=23 elapsed_us=357566 stable_timings=true
+

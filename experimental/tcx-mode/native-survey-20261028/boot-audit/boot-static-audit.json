@@ -1,0 +1,302 @@
+{
+  "status": "OFFLINE ONLY; never replay initialization",
+  "rom_sha256": "af41b8710a11262bc1ce20b7738cdaec2d03c2b1b2dc021e6b9ec83eb0d8b83b",
+  "skipped_palette_helpers": [
+    "0x94b",
+    "0x94c"
+  ],
+  "vram_bytes": 1048576,
+  "initial_strapping": 806032027,
+  "traces": [
+    {
+      "token": "0x8e0",
+      "writes": [
+        {
+          "address": 7340032,
+          "value": 0,
+          "fcode_offset": 2561
+        },
+        {
+          "address": 7340160,
+          "value": 0,
+          "fcode_offset": 2580
+        },
+        {
+          "address": 7340184,
+          "value": 0,
+          "fcode_offset": 2595
+        },
+        {
+          "address": 7340188,
+          "value": 2047,
+          "fcode_offset": 2615
+        },
+        {
+          "address": 3145792,
+          "value": 806032027,
+          "fcode_offset": 2635
+        },
+        {
+          "address": 3145792,
+          "value": 806032027,
+          "fcode_offset": 2635
+        },
+        {
+          "address": 3145792,
+          "value": 806032027,
+          "fcode_offset": 2635
+        },
+        {
+          "address": 3145792,
+          "value": 806032027,
+          "fcode_offset": 2635
+        },
+        {
+          "address": 7340192,
+          "value": 0,
+          "fcode_offset": 2649
+        },
+        {
+          "address": 7340196,
+          "value": 0,
+          "fcode_offset": 2663
+        },
+        {
+          "address": 7340200,
+          "value": 0,
+          "fcode_offset": 2677
+        },
+        {
+          "address": 7340204,
+          "value": 0,
+          "fcode_offset": 2694
+        },
+        {
+          "address": 7340208,
+          "value": 0,
+          "fcode_offset": 2708
+        },
+        {
+          "address": 7340224,
+          "value": 0,
+          "fcode_offset": 2722
+        },
+        {
+          "address": 7340228,
+          "value": 0,
+          "fcode_offset": 2736
+        },
+        {
+          "address": 7340232,
+          "value": 0,
+          "fcode_offset": 2750
+        },
+        {
+          "address": 7340236,
+          "value": 0,
+          "fcode_offset": 2764
+        }
+      ],
+      "reads": [
+        3145792,
+        3145792,
+        3145792,
+        3145792
+      ],
+      "delays": [
+        [
+          "delay_ms",
+          1
+        ],
+        [
+          "delay_ms",
+          1
+        ]
+      ]
+    },
+    {
+      "token": "0x8e1",
+      "writes": [
+        {
+          "address": 7340032,
+          "value": 0,
+          "fcode_offset": 2561
+        },
+        {
+          "address": 7340160,
+          "value": 251658240,
+          "fcode_offset": 2580
+        },
+        {
+          "address": 7340184,
+          "value": 128,
+          "fcode_offset": 2595
+        },
+        {
+          "address": 7340188,
+          "value": 0,
+          "fcode_offset": 2615
+        },
+        {
+          "address": 3145792,
+          "value": 806032027,
+          "fcode_offset": 2635
+        },
+        {
+          "address": 7340192,
+          "value": 8,
+          "fcode_offset": 2649
+        },
+        {
+          "address": 7340196,
+          "value": 40,
+          "fcode_offset": 2663
+        },
+        {
+          "address": 7340200,
+          "value": 87,
+          "fcode_offset": 2677
+        },
+        {
+          "address": 7340204,
+          "value": 352,
+          "fcode_offset": 2694
+        },
+        {
+          "address": 7340208,
+          "value": 375,
+          "fcode_offset": 2708
+        },
+        {
+          "address": 7340224,
+          "value": 1,
+          "fcode_offset": 2722
+        },
+        {
+          "address": 7340228,
+          "value": 5,
+          "fcode_offset": 2736
+        },
+        {
+          "address": 7340232,
+          "value": 36,
+          "fcode_offset": 2750
+        },
+        {
+          "address": 7340236,
+          "value": 936,
+          "fcode_offset": 2764
+        }
+      ],
+      "reads": [
+        3145792
+      ],
+      "delays": []
+    },
+    {
+      "token": "0x967",
+      "writes": [
+        {
+          "address": 2359296,
+          "value": 67108864,
+          "fcode_offset": 11028
+        },
+        {
+          "address": 2359304,
+          "value": 0,
+          "fcode_offset": 11585
+        },
+        {
+          "address": 2359296,
+          "value": 83886080,
+          "fcode_offset": 11028
+        },
+        {
+          "address": 2359304,
+          "value": 4278190080,
+          "fcode_offset": 11702
+        },
+        {
+          "address": 2359296,
+          "value": 100663296,
+          "fcode_offset": 11028
+        },
+        {
+          "address": 2359304,
+          "value": 0,
+          "fcode_offset": 11826
+        },
+        {
+          "address": 2359296,
+          "value": 117440512,
+          "fcode_offset": 11028
+        },
+        {
+          "address": 2359304,
+          "value": 117440512,
+          "fcode_offset": 11938
+        },
+        {
+          "address": 2359296,
+          "value": 0,
+          "fcode_offset": 11028
+        }
+      ],
+      "reads": [],
+      "delays": []
+    },
+    {
+      "token": "0x968",
+      "writes": [
+        {
+          "address": 2359296,
+          "value": 67108864,
+          "fcode_offset": 11028
+        },
+        {
+          "address": 2359304,
+          "value": 4278190080,
+          "fcode_offset": 11585
+        },
+        {
+          "address": 2359296,
+          "value": 83886080,
+          "fcode_offset": 11028
+        },
+        {
+          "address": 2359304,
+          "value": 0,
+          "fcode_offset": 11702
+        },
+        {
+          "address": 2359296,
+          "value": 100663296,
+          "fcode_offset": 11028
+        },
+        {
+          "address": 2359304,
+          "value": 2130706432,
+          "fcode_offset": 11826
+        },
+        {
+          "address": 2359296,
+          "value": 117440512,
+          "fcode_offset": 11028
+        },
+        {
+          "address": 2359304,
+          "value": 134217728,
+          "fcode_offset": 11938
+        },
+        {
+          "address": 2359296,
+          "value": 4278190080,
+          "fcode_offset": 11028
+        }
+      ],
+      "reads": [],
+      "delays": []
+    }
+  ],
+  "conclusion": "No separate geometry-dependent stride register found. Reset/default paths also write config/sense/misc/linecount/strapping and DAC controls; runtime set-resolution omits full initialization. Does not prove initialization must be repeated."
+}

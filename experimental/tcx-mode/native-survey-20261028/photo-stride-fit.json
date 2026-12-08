@@ -1,0 +1,132 @@
+{
+  "status": "APPROXIMATE PHOTO MODEL FIT ONLY",
+  "samples": 6840,
+  "assumptions": [
+    "Manually chosen corners; residual perspective/crop/calibration uncertainty",
+    "Photometric threshold110, samples from presumed cell interiors",
+    "Uniform linear pitch model with checker bit5 XOR bit15; border and blank-tail behavior omitted"
+  ],
+  "best": [
+    {
+      "pitch": 1024,
+      "agreement": 0.8263157894736842,
+      "origin": 18176,
+      "inverted": false
+    },
+    {
+      "pitch": 1020,
+      "agreement": 0.7369883040935673,
+      "origin": 46080,
+      "inverted": false
+    },
+    {
+      "pitch": 1028,
+      "agreement": 0.7318713450292398,
+      "origin": 10528,
+      "inverted": false
+    },
+    {
+      "pitch": 1152,
+      "agreement": 0.6109649122807017,
+      "origin": 23680,
+      "inverted": false
+    },
+    {
+      "pitch": 1016,
+      "agreement": 0.5926900584795322,
+      "origin": 26112,
+      "inverted": false
+    },
+    {
+      "pitch": 832,
+      "agreement": 0.5912280701754387,
+      "origin": 11648,
+      "inverted": true
+    },
+    {
+      "pitch": 1032,
+      "agreement": 0.5785087719298245,
+      "origin": 19360,
+      "inverted": true
+    },
+    {
+      "pitch": 1008,
+      "agreement": 0.5758771929824562,
+      "origin": 20792,
+      "inverted": true
+    },
+    {
+      "pitch": 800,
+      "agreement": 0.5450292397660819,
+      "origin": 3200,
+      "inverted": true
+    },
+    {
+      "pitch": 1056,
+      "agreement": 0.5409356725146199,
+      "origin": 23328,
+      "inverted": false
+    }
+  ],
+  "selected": [
+    {
+      "pitch": 800,
+      "agreement": 0.5450292397660819,
+      "origin": 3200,
+      "inverted": true
+    },
+    {
+      "pitch": 832,
+      "agreement": 0.5912280701754387,
+      "origin": 11648,
+      "inverted": true
+    },
+    {
+      "pitch": 1024,
+      "agreement": 0.8263157894736842,
+      "origin": 18176,
+      "inverted": false
+    },
+    {
+      "pitch": 1056,
+      "agreement": 0.5409356725146199,
+      "origin": 23328,
+      "inverted": false
+    },
+    {
+      "pitch": 1152,
+      "agreement": 0.6109649122807017,
+      "origin": 23680,
+      "inverted": false
+    },
+    {
+      "pitch": 1280,
+      "agreement": 0.5406432748538011,
+      "origin": 17440,
+      "inverted": true
+    }
+  ],
+  "caution": "Checker periodicity and camera/crop ambiguity prevent identifying physical pitch or source origin from these scores.",
+  "reference_preview_size": [
+    1824,
+    1368
+  ],
+  "reference_corners": [
+    [
+      238,
+      188
+    ],
+    [
+      1326,
+      223
+    ],
+    [
+      1274,
+      1054
+    ],
+    [
+      256,
+      1032
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+baseline_timing missed_or_inconsistent_wrap_us=45456; restart
+baseline_timing counter_gap last=506 line=496; restart capture
+baseline_timing missed_or_inconsistent_wrap_us=45456; restart
+baseline_timing counter_gap last=406 line=25; restart capture
+baseline_timing counter_gap last=807 line=135; restart capture
+baseline_timing counter_gap last=300 line=257; restart capture
+baseline_timing intervals=11 period_us=15149.364 expected_us=15150.364
+coded_source_rows_verified=892 no_clock_or_timing_writes=yes
+VISIBLE CODED ROWS: 1152x900 stride1152, redundant source-row IDs at left; restoration after180seconds.
+baseline_restored intervals=11 period_us=15148.364 expected_us=15150.364
+visible_trial=RESTORED
+coded_baseline_exit=0
+reg9+0x000=0x00200000
+reg9+0x040=0x300b129b
+reg9+0x080=0xffffffff
+reg9+0x09c=0x00000283
+reg9+0x0a0=0x00000005
+reg9+0x0a4=0x00000015
+reg9+0x0a8=0x0000005d
+reg9+0x0ac=0x00000173
+reg9+0x0b0=0x0000017d
+reg9+0x0c0=0x00000001
+reg9+0x0c4=0x00000009
+reg9+0x0c8=0x00000024
+reg9+0x0cc=0x000003a8
+reg9+0x818=0x03000090
+linecount_sample[0]=0x00000015
+linecount_sample[1]=0x0000002c
+linecount_sample[2]=0x00000043
+linecount_sample[3]=0x0000007a
+linecount_sample[4]=0x00000099
+linecount_sample[5]=0x000000b0
+linecount_sample[6]=0x000000c7
+linecount_sample[7]=0x000000de
+linecount_sample[8]=0x00000116
+linecount_sample[9]=0x0000012f
+linecount_sample[10]=0x00000147
+linecount_sample[11]=0x00000164
+linecount_sample[12]=0x0000017c
+linecount_sample[13]=0x000001b5
+linecount_sample[14]=0x000001ce
+linecount_sample[15]=0x000001e5
+Snapshot complete. Active FS/PLL contents and runtime switching are not established by this read-only result.

@@ -1,0 +1,16 @@
+{
+  "duration_seconds": 15.053,
+  "presentation_calls_estimate": 300,
+  "presentation_calls_per_second": 19.929585996146947,
+  "one_second_presentation_min": 16.989,
+  "one_second_presentation_max": 22.012,
+  "cpu_percent": 97.91974091543213,
+  "main_lwp_user_percent": 92.47,
+  "main_lwp_system_percent": 0.4,
+  "major_faults": 0,
+  "disk_input_blocks": 0,
+  "stack_samples": 12,
+  "script_selector_samples": 8,
+  "input_poll_samples": 3,
+  "mutex_samples": 1
+}

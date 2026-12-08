@@ -1,0 +1,1 @@
+existing_driver_reg12_kva=0x00000000 (metadata only, no register access)

@@ -1,0 +1,10 @@
+{
+  "samples": 12000,
+  "elapsed_us": 353894.0,
+  "read_duration_median_us": 19.0,
+  "read_duration_max_us": 573.0,
+  "non_boundary_backward_events": [],
+  "invalid_lines": 0,
+  "raw_csv_sha256": "162365dd60a3c7626df322db02d2983fca577c40d1261e7a1057eadbbb85036f",
+  "raw_csv_location": "research/tcx-native-survey/counter-coherence.csv (workspace; not duplicated into repository)"
+}

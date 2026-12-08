@@ -1,0 +1,18 @@
+{
+  "scale2-cpu-presentations.csv": {
+    "seconds": 15.007,
+    "calls": 112,
+    "calls_per_second": 7.463310188578664,
+    "cpu_percent": 98.08796694875726,
+    "major_faults": 6,
+    "input_blocks": 0
+  },
+  "scale2-cpu-presentations-second.csv": {
+    "seconds": 14.997,
+    "calls": 106,
+    "calls_per_second": 7.068160032006401,
+    "cpu_percent": 97.41981662999265,
+    "major_faults": 16,
+    "input_blocks": 2
+  }
+}

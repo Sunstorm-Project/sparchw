@@ -1,0 +1,24 @@
+Continued audit after user asked to resume, 28 October2026
+
+No further user screen inspection requested, and no physical graphics writes performed during this audit. Read-only counter capture only. Original restored state retained.
+
+New reproducible offline evidence:
+- audit_boot.py runs four controller/DAC init routines through byte-verified ROM interpreter, substituting memory capture for MMIO. Two palette-only helpers094b/094c explicitly skipped; DAC control programming retained. The original SS4 ROM hash is enforced by existing decoder. No hardware initialization is replayed.
+- Controller zero/default sequences include config/sense/misc/linecount/strapping plus timing registers. Default strapping calculation from captured300b129b stays300b129b. No independent width-dependent stride register appears in mode-set sequence. Full reset/init remains unsuitable: includes VRAM clearing and whole PLL-table rewrite elsewhere. No new justification for strapping/reset writes.
+- DAC normal controls trace: read maskff, blink mask00, command7f, test08, final addressff. Physical current DAC internal values have NOT been read. Do not infer a measured discrepancy.
+- ROM's own miscellaneous-bit diagram0892 places D-VS/D-HS at25/24 and EN-S at7, EN-V at10. Solaris tcx_set_vidstate agrees with mask0f000400. Our tests held disable-sync bits03000000 during mode application, whereas ROM init/default writes80 and set-resolution ORs80. This is a concrete untested sync-transition difference, not proof of causality. High27/26 fields VS-L/HS-L also must not be confused with low300 live status. No guessing polarity writes.
+
+Measurement audit:
+- Physical read-only existingreg9 capture:12000 samples in353894us, median ioctl19us, longest573us, no invalid counter values, no non-boundary backward events in this capture. Timings rechecked unchanged. This supports this baseline sample set; it does NOT establish the cause of prior discontinuities or retrospectively validate every discarded event. Full CSV local; hash retained in summary.
+
+Better diagnostic prepared OFFLINE ONLY:
+- ../patterns/address_pattern.c generates redundant source-row binary tags and inverse copies with parity plus a four-pixel border. Rows encode their own number rather than an ambiguous repeating checkerboard. It makes wrong-row/repeated-row hypotheses measurable if another photographed display test is later justified.
+- Host tests recover every non-border row across320x200,640x400,640x480,800x600,1024x768,1152x900; reject damaged or shifted tags and check capacity guards. Strict hostC89 and SPARC compilation passed. No new image displayed, no palette change, no deployment.
+
+Next investigation design, not executed:
+Use a coded baseline at original1152x900 before any clock/timing change as a control, then a coded exact-ROM mode with stock-driver state2 (video off but sync active) instead of state0 (both sync outputs disabled). Retain timing-before-clock and correct deferred-close restoration. Compare decoded row IDs, not just whether stripes look different. This would require graphics coordination and a useful camera observation; no request or run is made in this audit. Current conclusions remain: clock/timing control works, visible low modes unresolved, VRAM800readbacks intact; no evidence requiring ROM replacement.
+
+Existing-photo analysis (no new screen test):
+- Rectified the first1024x768 photo using manually selected screen corners; evaluated uniform-pitch checker hypotheses at6840 non-power-of-two-spaced sample points, allowing phase/origin/contrast ambiguity. Within this approximate model,1024pitch matches82.6percent versus61.1percent for the old1152pitch. Scores do NOT establish actual physical pitch or origin; periodic checker patterns and photo calibration are underdetermined. This weakens the rationale for blindly substituting1152 as a fix, rather than ruling every layout issue out.
+- Initial exploratory sample spacing8 aliasing favored1016; changed to7 to avoid power-of-two sampling alias before retaining results. Also scaled preview corners to full4032x3024photo. Retain method limitations; do not treat either exploratory artifact as hardware evidence.
+- Source script reads original user photo but does not alter/copy it into repository. A coded source-row pattern is needed for a less ambiguous address hypothesis if later inspection is justified.

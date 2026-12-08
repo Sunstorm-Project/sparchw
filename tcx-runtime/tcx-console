@@ -1,0 +1,66 @@
+#!/bin/sh
+# Fixed privileged operation; called only by the native guardian with a clean
+# environment and a freshly created root-only lease. Never executes a game.
+set -eu
+lease=/var/run/sst-tcx-mode.lock
+case "${1:-}" in
+start)
+    if ps -e -o pid,args | /usr/bin/nawk '$2 ~ /(^|\/)Xsun$/ {found=1} END {exit !found}'; then
+        echo 'tcx-mode: stop Xsun before using hardware modes' >&2
+        exit 1
+    fi
+    : > "$lease/started"
+    if grep '/dev/sysmsg' /etc/syslog.conf >/dev/null; then
+        cp -p /etc/syslog.conf "$lease/syslog.conf"
+        : > "$lease/console.log"
+        chmod 600 "$lease/console.log"
+        sed 's@/dev/sysmsg@/var/run/sst-tcx-mode.lock/console.log@g' "$lease/syslog.conf" > /etc/syslog.conf
+        for pid in `ps -e -o pid,args | /usr/bin/nawk '$2=="/usr/sbin/syslogd" {print $1}'`; do kill -HUP "$pid"; done
+    fi
+    stty -g < /dev/console > "$lease/tty" 2>/dev/null || rm -f "$lease/tty"
+    : > "$lease/ttymon"
+    # A foreground console launch already has its login shell waiting for it.
+    # Solaris refuses to stop that shell. Leave the launch ancestry alone.
+    readers=`ps -e -o pid,ppid,tty,args | /usr/bin/nawk -v self="$$" '
+        NR > 1 {
+            parent[$1] = $2
+            if ($3 == "console" && ($4 ~ /(^|\/)(ttymon|login|bash)$/ || $4 == "-bash"))
+                reader[$1] = 1
+        }
+        END {
+            if (!(self in parent)) exit 1
+            for (p = self; p > 1 && !(p in ancestor); p = parent[p])
+                ancestor[p] = 1
+            for (p in reader)
+                if (!(p in ancestor)) print p
+        }'`
+    for pid in $readers; do
+        state=`ps -p "$pid" -o s= | tr -d ' '`
+        if test "$state" != T; then
+            echo "$pid" >> "$lease/ttymon"
+            kill -STOP "$pid"
+        fi
+    done
+    ;;
+stop)
+    # A refused preflight (for example Xsun) must not reset its keyboard.
+    if test ! -f "$lease/started"; then exit 0; fi
+    bad=0
+    # Fixed recovery command. The native caller verifies its trusted path.
+    /opt/sst/bin/kbd_reset -q || bad=1
+    if test -s "$lease/tty"; then stty "`cat "$lease/tty"`" < /dev/console || bad=1; fi
+    if test -f "$lease/syslog.conf"; then
+        if cp -p "$lease/syslog.conf" /etc/syslog.conf; then rm -f "$lease/syslog.conf"; else bad=1; fi
+        for pid in `ps -e -o pid,args | /usr/bin/nawk '$2=="/usr/sbin/syslogd" {print $1}'`; do kill -HUP "$pid" || :; done
+    fi
+    if test -f "$lease/ttymon"; then
+        while read pid; do
+            # Resume only a still-existing console ttymon, never a reused PID.
+            if ps -p "$pid" -o tty,args | /usr/bin/nawk '$1=="console" && ($2 ~ /(^|\/)ttymon$/ || $2 ~ /(^|\/)login$/ || $2 ~ /^-?bash$/ || $2 ~ /\/bash$/) {found=1} END {exit !found}'; then kill -CONT "$pid" || :; fi
+        done < "$lease/ttymon"
+    fi
+    rm -f "$lease/ttymon" "$lease/console.log" "$lease/tty" "$lease/started"
+    exit "$bad"
+    ;;
+*) exit 2 ;;
+esac

@@ -1,0 +1,11 @@
+tcx-mode: 1152x900 period 15149.136us
+Using configuration file: /export/home/developer/tcx-scummvm-test/hq-tcx.ini
+WARNING: sparcfb-gfx-noX: sparc_fb_init OK, fb=1152x900, depth=8, linebytes=1152, fb_size=1048576, have_dac=1, scale=2!
+sst_getMillis: SST_GETMILLIS_DIV=1 epoch=4269
+SDL_audio: cb avg=111us max=126us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=110us max=113us over50ms=0/50 (data_len=4096)
+tcx-mode: insufficient intervals 0 reads 250000
+tcx-mode: rate check failed
+Unable to select supervised TCX mode for 320x200 at 2x!
+tcx-mode: 1152x900 period 15148.818us
+tcx-mode: final restoration complete

@@ -1,0 +1,26 @@
+Earlier-AI hypothesis recheck,28October2026
+
+Scope: reviewed historical technical notes project_ics2572_2026_04_27_session.md, project_ics2572_fcode_breakthrough.md and project_ics2572_clock_programming.md from original project's local memory. These are historical claims, not new instructions or authoritative hardware proof. No credentials or workflow commands copied.
+
+Clock-lock claim:
+Older tests wrote supposed serial/FS bits at reg9+0/SBus300000. Byte-verified ROM places ics2572! at reg12/SBus280000, using nibble<<24. Current physical FS2/4/10 tests changed measured scan periods at predicted ratios and restored them. Thus those old failures do not establish an immutable postboot clock or pin-strapped FS latch. Serial PLL table programming is still UNTESTED; successful selection is not proof of programming.
+
+Strapping claim:
+The same old session first reports reg040 fully writable at300b129b, then claims a locked all-zero strapping at SBus700040. Correct ROM strapping address is300040, and current readback300b129b agrees with ROM default calculation. The old notes conflate addresses and contradict their own observations. We have NOT performed a new strapping write test, so do not assert either runtime writability or a lock. The masks are not documented clock-enable keys. No new strapping/reset writes justified by this recheck.
+
+Initialization constraint:
+Remains a plausible broader concern. Correct timing readback and average pixel-clock frequency do not prove VRAM serial-fetch/address alignment or DAC output setup. Both custom800 and exact-ROM1024 visible modes are bad; timing-before-clock alone failed to clean image. Generic mode-set routine is separated from boot reset/default/DAC initialization; repeating full initialization would clear VRAM and overwrite clock table, so do not use it as an experiment. A modified ROM might matter if a genuine boot-only constraint is later established; current evidence does not establish that requirement.
+
+Previously skipped console callback09aa:
+Decoded body loads width/height and character dimensions, invokes FCode token18b fb8-install, then assigns blink-screen/draw-logo/reset-screen/toggle-cursor hooks. reset-screen hook098c calls08b0, which ORsVIDEO400 via misc; no full controller reset in that hook. Sun's FCode documentation describes fb8-install as installing generic software console operations and dimensions. The visible body adds no separate TCX scanout-geometry write. Native built-in Sun implementation was not fully disassembled, so this is not a proof that no side effect can occur.
+Primary reference: https://docs.oracle.com/cd/E19957-01/802-3239-10/fulldict.html
+
+Controlled next candidate prepared ONLY:
+coded_sync_trial.c offers --sync-on-coded or --sync-off-coded. Same ROM1024/FS4,timing-before-clock,source-row-tagged pixel data,three-minute duration and tested deferred-close restoration. ONLY forward blanking controls differ between the two coded options: clear DPMS disable-sync bits for on; retain original03000000 for off. Verifies all760non-border source-row tags through CPU mapping before output. Pure generator/decoder has independent tests. Compiled strictSPARC, not uploaded or executed. This is not a fix claim and no new user screen inspection is requested in this audit.
+
+A photograph of coded rows, if later authorized, can be rectified and decoded with ../patterns/decode_photo_rows.py. Synthetic test detects identity rows and a known64-row source shift. Real-photo calibration and contrast remain limitations. No claim actual photos contain coded rows: all existing photos are ordinary checkerboards.
+
+Decoder validation extension:
+Synthetic perspective/resampling/noise test accepts302correct row IDs for identity,300for known64-row shift,300for inverted contrast; accepted source IDs >99percent within one row of truth. Low-confidence rows are rejected, not guessed. These are synthetic checks, not real-camera validation. Generic contrast inversion is now explicit in decoded row metadata.
+
+Coded sync-active physical trial STARTED with explicit user approval for180seconds. Preflight restored03000090/no Xsun or game. Independent active snapshot confirms exactROM1024timing/video on. Await end/restoration and photograph; no visible correctness claim.

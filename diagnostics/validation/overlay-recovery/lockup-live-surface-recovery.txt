@@ -1,0 +1,3 @@
+ 
+Live SDL GUI buffer recreated at640x480; game preserved.
+

@@ -1,0 +1,11 @@
+Original-mode coded baseline, user photo IMG_2678, 2026-10-28.
+
+No timing or clock writes on executed baseline path. CPU source row tags verified: 892. Final repeat measured preopen 15149.136 us and restored 15151.000 us versus expected 15150.364 us. Automatic restoration passed; process exit 0.
+
+Visual observation: redundant row-code columns remain at the left, unlike the displaced middle-image tags in changed-mode IMG_2677. Most central checker squares are intact. Baseline is substantially cleaner but NOT a perfect control: a horizontal discontinuity near the top, stepped/diagonal changes near the right edge, and a console su-success message across the lower image remain visible. Do not classify the baseline as wholly clean or claim the remaining artifacts have a unique cause.
+
+The console message proves another framebuffer writer is active during the test. The independent remote su verification itself can generate console output. Stop using such a login during future visible windows; any follow-up must establish a quiet-console control and distinguish console changes from scanout changes. Do not disable logging or alter console configuration without a scoped plan. Existing photo does not establish that console output explains all striping in other modes.
+
+Conclusion: original-mode presentation is substantially better; changed-mode corruption remains real and unresolved, but timing/clock writes alone cannot yet be assigned as its sole cause. No ROM requirement established. No new physical test started after this photograph.
+
+Sampler changes: monotonic timing and bounded 5-second acquisition before framebuffer open, no hot-loop printing. Earlier pre-display failures reflect insufficient coherent counter samples; repeat-2 and repeat-3 passed. No clock writes were added to obtain baseline.

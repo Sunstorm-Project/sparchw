@@ -1,0 +1,32 @@
+driver_vidstate_cleanup before=0x00000790 after=0x03000090 video_off=YES
+reg9+0x000=0x00200000
+reg9+0x040=0x300b129b
+reg9+0x080=0xffffffff
+reg9+0x09c=0x000000d7
+reg9+0x0a0=0x00000005
+reg9+0x0a4=0x00000015
+reg9+0x0a8=0x0000005d
+reg9+0x0ac=0x00000173
+reg9+0x0b0=0x0000017d
+reg9+0x0c0=0x00000001
+reg9+0x0c4=0x00000009
+reg9+0x0c8=0x00000024
+reg9+0x0cc=0x000003a8
+reg9+0x818=0x03000090
+linecount_sample[0]=0x0000021f
+linecount_sample[1]=0x00000237
+linecount_sample[2]=0x00000270
+linecount_sample[3]=0x00000288
+linecount_sample[4]=0x000002a0
+linecount_sample[5]=0x000002b8
+linecount_sample[6]=0x000002d0
+linecount_sample[7]=0x00000308
+linecount_sample[8]=0x00000321
+linecount_sample[9]=0x00000339
+linecount_sample[10]=0x00000351
+linecount_sample[11]=0x0000036f
+linecount_sample[12]=0x000003a8
+linecount_sample[13]=0x00000018
+linecount_sample[14]=0x00000030
+linecount_sample[15]=0x00000048
+Snapshot complete. Active FS/PLL contents and runtime switching are not established by this read-only result.

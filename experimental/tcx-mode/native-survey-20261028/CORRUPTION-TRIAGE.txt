@@ -1,0 +1,13 @@
+What is established:
+- Stable visibly corrupted800x600 image in photo.
+- Pixel clock/scan period match predictions.
+- CPU-visible full1MiB contents match intended packed800 pattern, ten samples blanked and ten with video enabled.
+- Complete timing/frequency/video-state restoration verified after both tests.
+
+What is NOT established:
+- Actual TCX scanout stride/address interpretation equals800.
+- Byte writes and CPU readbacks prove correct serial VRAM fetch/pixel pipeline.
+- PLL average-frequency agreement proves electrical phase/jitter compatibility.
+- LCD sampling/phase/clock adjustment is correct for the custom timing.
+
+Do not guess a stride correction or change strapping/reset fields from the photo. Next useful visual comparison is exact firmware1024x768 preset with complete checkerboard. If that works and800fails, focus on custom geometry/timing/clock path. If both fail, focus on common runtime transition, VRAM-fetch setup or monitor sampling. If needed later, address-coded row patterns and pattern readback should distinguish geometry from transport. QEMU's incomplete TCX timing/scanout emulation cannot settle physical VRAM serial-port behavior. No ScummVM changes deployed.

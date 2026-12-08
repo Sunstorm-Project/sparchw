@@ -1,0 +1,5 @@
+ 
+***** ENGINE HAS SHUTDOWN
+tcx-mode: 1152x900 period 15150.545us
+tcx-mode: final restoration complete
+

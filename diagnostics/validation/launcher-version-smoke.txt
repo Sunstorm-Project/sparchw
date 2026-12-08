@@ -1,0 +1,55 @@
+
++ set -e
++ + dirname ./bin/run-tcx-scummvm
+base=./bin
++ + cd ./bin
++ pwd
+base=/export/home/developer/tcx-scummvm-test/bin
++ /usr/bin/id
++ grep ^uid=0(
++ 1> /dev/null
++ ps -e -o pid,args
++ /usr/bin/nawk $2 ~ /(^|\/)Xsun$/ {found=1} END {exit !found}
++ lease=/var/tmp/sst-tcx-mode.lock
++ mkdir /var/tmp/sst-tcx-mode.lock
++ 2> /dev/null
++ restore_console=0
++ stopped_console=
++ + ps -e -o pid,args
++ /usr/bin/nawk $2=="/usr/sbin/syslogd" {print $1}
+syslog_pid=229
++ trap cleanup 0
++ trap exit 1 1 2 15
++ grep /dev/sysmsg /etc/syslog.conf
++ 1> /dev/null
++ ps -e -o pid,args
++ /usr/bin/nawk $2=="/usr/lib/saf/ttymon" && /-d \/dev\/console/ {print $1}
++ + ps -p 324 -o s=
++ tr -d
+state=T
++ test T != T
++ unset DISPLAY SPARCFB_VIEWPORT_W SPARCFB_VIEWPORT_H SPARCFB_LINEBYTES
++ :
++ SPARCFB_CONSOLE_QUIET=1
++ export SPARCFB_CONSOLE_QUIET
++ SDL_VIDEODRIVER=sparcfb
++ export SDL_VIDEODRIVER
++ SPARCFB_SCALE=1
++ export SPARCFB_SCALE
++ LD_LIBRARY_PATH=/export/home/developer/tcx-scummvm-test/bin/../lib:/opt/sst/lib:/usr/openwin/lib
++ export LD_LIBRARY_PATH
++ /export/home/developer/tcx-scummvm-test/bin/tcx-mode-run -- /export/home/developer/tcx-scummvm-test/bin/scummvm --version
++ guardian_pid=1122
++ trap kill -TERM "$guardian_pid" 2>/dev/null || :; wait "$guardian_pid"; exit 1 1 2 15
++ set +e
++ wait 1122
+tcx-mode: 1152x900 period 15150.636us
+ScummVM 2026.2.0 (Oct 29 2026 04:10:53)
+Using SDL backend with SDL 2.32.10
+Features compiled in: TAINTED MP3 TiMidity RGB zLib FreeType2 JPEG PNG SDL_net SDL2
+tcx-mode: 1152x900 period 15149.591us
+tcx-mode: final restoration complete
++ result=0
++ exit 0
++ cleanup
+

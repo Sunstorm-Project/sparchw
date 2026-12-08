@@ -1,0 +1,229 @@
+tcx-mode: 1152x900 period 15149.818us
+Using configuration file: /export/home/developer/tcx-scummvm-test/hq-tcx.ini
+WARNING: sparcfb-gfx-noX: sparc_fb_init OK, fb=1152x900, depth=8, linebytes=1152, fb_size=1048576, have_dac=1, scale=1!
+sst_getMillis: SST_GETMILLIS_DIV=1 epoch=4145
+tcx-mode: 640x480 period 13341.500us
+SDL_audio: cb avg=110us max=126us over50ms=0/50 (data_len=4096)
+User picked target 'heroinesquest' (engine ID 'ags', game ID 'heroinesquest')...
+Running Heroine's Quest: The Herald of Ragnarok (Steam)
+heroine's quest.ags: 5a61e3d27494f480ba0e8af34cd872ac, 77680620 bytes.
+SDL_audio: cb avg=110us max=112us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=110us max=128us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=110us max=113us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=111us max=129us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=111us max=210us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=111us max=113us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=111us max=113us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=111us max=127us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=111us max=132us over50ms=0/50 (data_len=4096)
+WARNING: TODO: SetCurrentDirectory: /export/home/developer/games/heroinesquest!
+Initializing backend libs
+Initializing game data
+Opened game data file: game28.dta
+Game data version: 3060021
+Compiled with: 3.6.0.52
+Startup directory: ./
+Data directory: ./
+Setting up game configuration
+Voice pack found: speech.vox
+audio.vox found and initialized.
+Initializing TTF renderer
+Initializing mouse: number of buttons reported is 3
+Initialize path finder library
+Game title: 'Heroine's Quest 1.2'
+Game uid (old format): `1250531575`
+Game guid: '{c3f21943-e331-4afe-9bc1-d916d0075cb3}'
+SDL_audio: cb avg=111us max=355us over50ms=0/50 (data_len=4096)
+Game GUI version: 119
+SDL_audio: cb avg=111us max=131us over50ms=0/50 (data_len=4096)
+Requested script API: v3.6.0-final (3060026), compat level: v3.3.0 (1)
+Game native resolution: 320 x 200 (8 bit)
+SDL_audio: cb avg=111us max=124us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=111us max=113us over50ms=0/50 (data_len=4096)
+Plugin 'agsteam' loaded, resolving imports...
+SDL_audio: cb avg=111us max=122us over50ms=0/50 (data_len=4096)
+Checking for disk space
+Graphic settings: driver: D3D9, windowed: yes, screen size: 0 x 0, game scale: round
+Graphic settings: refresh rate (optional): 0, vsync: 0
+Requested graphics driver 'D3D9' not found, will try existing drivers instead
+SDL_audio: cb avg=111us max=124us over50ms=0/50 (data_len=4096)
+Graphics driver set: ScummVM 2D renderer
+Graphics mode set: 320 x 200 (8-bit) windowed, on display 0
+Graphics mode set: refresh rate (optional): 0, vsync: 0
+Mouse speed control: enabled, unit: 1.000000, user value: 1.000000
+Multitasking mode set: 0
+Setting up window
+Multitasking mode set: 0
+Initialize sprites
+WARNING: FSNode::createDirectory: '_quantized' already exists!
+SSTAssetCache: enabled at /export/home/developer/games/heroinesquest/_quantized
+SDL_audio: cb avg=111us max=114us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=111us max=123us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=111us max=114us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=111us max=113us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=111us max=114us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=111us max=114us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=111us max=114us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=112us max=732us over50ms=0/50 (data_len=4096)
+Engine initialization complete
+Starting game
+Restoring saved game '/saves/heroinesquest.000'
+SDL_audio: cb avg=113us max=755us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=113us max=129us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=113us max=113us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=112us max=113us over50ms=0/50 (data_len=4096)
+WARNING: [sst-pcm] audio:au00001D.ogg rate=44100 stereo=1!
+WARNING: Audio stream did not support seeking!
+WARNING: Audio stream did not support seeking!
+WARNING: Audio stream did not support seeking!
+SDL_audio: cb avg=143us max=14403us over50ms=0/50 (data_len=4096)
+SSTAssetCache: loaded exact palette colour lookup
+SDL_audio: cb avg=279us max=15841us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=2308!
+SDL_audio: cb avg=413us max=15826us over50ms=0/50 (data_len=4096)
+WARNING: SST AGS stages: 5165 ms, 190 ticks; input=173 early-script=915 controls=167 update=91 late-script=57 audio=133 render=1628 events=1848 tail/wait=98!
+SDL_audio: cb avg=540us max=16600us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=650us max=15852us over50ms=0/50 (data_len=4096)
+WARNING: SST AGS stages: 5011 ms, 266 ticks; input=236 early-script=1355 controls=242 update=140 late-script=69 audio=146 render=981 events=1599 tail/wait=167!
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=1212!
+WARNING: sparcfb-gfx-noX: 1.9 fps (native 8-bit, scale=1)!
+SDL_audio: cb avg=752us max=14907us over50ms=0/50 (data_len=4096)
+WARNING: [sst-pcm] audio:au000094.ogg rate=44100 stereo=0!
+SDL_audio: cb avg=875us max=22044us over50ms=0/50 (data_len=4096)
+WARNING: [sst-pcm] audio:au000097.ogg rate=44100 stereo=0!
+WARNING: SST AGS stages: 5014 ms, 251 ticks; input=232 early-script=1208 controls=257 update=114 late-script=66 audio=178 render=1066 events=1638 tail/wait=185!
+SDL_audio: cb avg=1010us max=31247us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=790!
+SDL_audio: cb avg=1096us max=15732us over50ms=0/50 (data_len=4096)
+WARNING: SST AGS stages: 5011 ms, 262 ticks; input=221 early-script=1619 controls=251 update=132 late-script=61 audio=205 render=760 events=1491 tail/wait=188!
+SDL_audio: cb avg=1177us max=16600us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=106!
+WARNING: sparcfb-gfx-noX: 7.9 fps (native 8-bit, scale=1)!
+SDL_audio: cb avg=1253us max=15447us over50ms=0/50 (data_len=4096)
+WARNING: SST AGS stages: 5010 ms, 267 ticks; input=236 early-script=1291 controls=247 update=140 late-script=57 audio=172 render=1111 events=1508 tail/wait=162!
+SDL_audio: cb avg=1331us max=15509us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=111!
+SDL_audio: cb avg=1400us max=15802us over50ms=0/50 (data_len=4096)
+WARNING: SST AGS stages: 5020 ms, 251 ticks; input=221 early-script=1333 controls=253 update=106 late-script=44 audio=184 render=1255 events=1359 tail/wait=172!
+SDL_audio: cb avg=1465us max=15403us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=106!
+WARNING: sparcfb-gfx-noX: 13.3 fps (native 8-bit, scale=1)!
+SDL_audio: cb avg=1527us max=15212us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=151!
+SDL_audio: cb avg=1592us max=15618us over50ms=0/50 (data_len=4096)
+WARNING: SST AGS stages: 5010 ms, 248 ticks; input=239 early-script=1355 controls=203 update=132 late-script=47 audio=148 render=1257 events=1352 tail/wait=193!
+SDL_audio: cb avg=1649us max=15657us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=1704us max=15383us over50ms=0/50 (data_len=4096)
+WARNING: SST AGS stages: 5094 ms, 159 ticks; input=459 early-script=896 controls=165 update=96 late-script=36 audio=271 render=1270 events=1557 tail/wait=296!
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=106!
+WARNING: sparcfb-gfx-noX: 10.0 fps (native 8-bit, scale=1)!
+SDL_audio: cb avg=1778us max=51959us over50ms=1/50 (data_len=4096)
+WARNING: SST native CPU profile started!
+SDL_audio: cb avg=1832us max=15415us over50ms=0/50 (data_len=4096)
+WARNING: SST AGS stages: 5001 ms, 224 ticks; input=192 early-script=1198 controls=203 update=153 late-script=48 audio=135 render=1270 events=1542 tail/wait=178!
+SDL_audio: cb avg=1880us max=16029us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=115!
+SDL_audio: cb avg=1942us max=53906us over50ms=1/50 (data_len=4096)
+WARNING: SST AGS stages: 5006 ms, 264 ticks; input=386 early-script=1346 controls=219 update=127 late-script=67 audio=179 render=935 events=1508 tail/wait=168!
+SDL_audio: cb avg=1986us max=15588us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=105!
+WARNING: sparcfb-gfx-noX: 9.3 fps (native 8-bit, scale=1)!
+SDL_audio: cb avg=2033us max=16156us over50ms=0/50 (data_len=4096)
+WARNING: SST AGS stages: 5029 ms, 251 ticks; input=206 early-script=1246 controls=236 update=125 late-script=55 audio=174 render=1267 events=1497 tail/wait=149!
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=106!
+SDL_audio: cb avg=2074us max=15297us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=2112us max=15550us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=106!
+WARNING: sparcfb-gfx-noX: 11.6 fps (native 8-bit, scale=1)!
+WARNING: SST AGS stages: 5004 ms, 250 ticks; input=207 early-script=1277 controls=314 update=112 late-script=75 audio=181 render=1042 events=1513 tail/wait=218!
+SDL_audio: cb avg=2150us max=15685us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=2190us max=16115us over50ms=0/50 (data_len=4096)
+WARNING: SST native CPU profile saved: 1017 samples in 20016 ms!
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=105!
+SDL_audio: cb avg=2229us max=17519us over50ms=0/50 (data_len=4096)
+WARNING: SST AGS stages: 5016 ms, 200 ticks; input=183 early-script=1092 controls=189 update=91 late-script=39 audio=147 render=1890 events=1210 tail/wait=124!
+SDL_audio: cb avg=2262us max=15666us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=114!
+WARNING: sparcfb-gfx-noX: 12.3 fps (native 8-bit, scale=1)!
+SDL_audio: cb avg=2295us max=15618us over50ms=0/50 (data_len=4096)
+WARNING: SST AGS stages: 5020 ms, 251 ticks; input=218 early-script=1281 controls=249 update=132 late-script=66 audio=168 render=1258 events=1419 tail/wait=161!
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=118!
+SDL_audio: cb avg=2331us max=17548us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=2375us max=58878us over50ms=1/50 (data_len=4096)
+WARNING: SST AGS stages: 5016 ms, 251 ticks; input=191 early-script=1240 controls=237 update=135 late-script=46 audio=165 render=1292 events=1482 tail/wait=148!
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=111!
+WARNING: sparcfb-gfx-noX: 13.3 fps (native 8-bit, scale=1)!
+SDL_audio: cb avg=2403us max=14794us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=2431us max=15753us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=114!
+WARNING: SST AGS stages: 5008 ms, 250 ticks; input=226 early-script=1213 controls=212 update=128 late-script=66 audio=150 render=1344 events=1439 tail/wait=159!
+WARNING: [sst-pcm] audio:au000095.ogg rate=44100 stereo=0!
+SDL_audio: cb avg=2468us max=16741us over50ms=0/50 (data_len=4096)
+WARNING: [sst-pcm] audio:au000095.ogg rate=44100 stereo=0!
+SDL_audio: cb avg=2501us max=17491us over50ms=0/50 (data_len=4096)
+WARNING: SST AGS stages: 5005 ms, 231 ticks; input=182 early-script=1238 controls=210 update=109 late-script=69 audio=146 render=1310 events=1526 tail/wait=152!
+SDL_audio: cb avg=2527us max=16872us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=1301!
+WARNING: sparcfb-gfx-noX: 9.5 fps (native 8-bit, scale=1)!
+SDL_audio: cb avg=2551us max=16123us over50ms=0/50 (data_len=4096)
+WARNING: SST AGS stages: 5000 ms, 248 ticks; input=186 early-script=1211 controls=229 update=138 late-script=105 audio=167 render=1116 events=1613 tail/wait=159!
+SDL_audio: cb avg=2579us max=15834us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=2602us max=15905us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=1737!
+SDL_audio: cb avg=2651us max=104820us over50ms=1/50 (data_len=4096)
+WARNING: SST AGS stages: 5008 ms, 259 ticks; input=224 early-script=1261 controls=380 update=120 late-script=86 audio=177 render=1038 events=1488 tail/wait=164!
+SDL_audio: cb avg=2672us max=14825us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=2699us max=15763us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=1246!
+WARNING: sparcfb-gfx-noX: 7.3 fps (native 8-bit, scale=1)!
+WARNING: SST AGS stages: 5001 ms, 262 ticks; input=252 early-script=1325 controls=267 update=126 late-script=83 audio=153 render=990 events=1521 tail/wait=173!
+SDL_audio: cb avg=2719us max=15904us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=122!
+SDL_audio: cb avg=2743us max=15490us over50ms=0/50 (data_len=4096)
+WARNING: SST AGS stages: 5020 ms, 252 ticks; input=193 early-script=1260 controls=243 update=122 late-script=57 audio=179 render=1325 events=1413 tail/wait=147!
+SDL_audio: cb avg=2762us max=15797us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=215!
+WARNING: sparcfb-gfx-noX: 12.4 fps (native 8-bit, scale=1)!
+SDL_audio: cb avg=2784us max=15521us over50ms=0/50 (data_len=4096)
+WARNING: SST AGS stages: 5017 ms, 251 ticks; input=207 early-script=1354 controls=264 update=108 late-script=55 audio=172 render=1085 events=1537 tail/wait=169!
+SDL_audio: cb avg=2802us max=15951us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=123!
+SDL_audio: cb avg=2820us max=15509us over50ms=0/50 (data_len=4096)
+WARNING: SST AGS stages: 5001 ms, 250 ticks; input=212 early-script=1245 controls=248 update=129 late-script=69 audio=175 render=1266 events=1441 tail/wait=134!
+SDL_audio: cb avg=2837us max=15177us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=105!
+WARNING: sparcfb-gfx-noX: 12.1 fps (native 8-bit, scale=1)!
+SDL_audio: cb avg=2856us max=15390us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=106!
+WARNING: SST AGS stages: 5002 ms, 250 ticks; input=192 early-script=1223 controls=245 update=117 late-script=61 audio=166 render=1257 events=1446 tail/wait=174!
+SDL_audio: cb avg=2872us max=14652us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=2887us max=15189us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=106!
+WARNING: sparcfb-gfx-noX: 13.8 fps (native 8-bit, scale=1)!
+WARNING: SST AGS stages: 5021 ms, 251 ticks; input=200 early-script=1254 controls=256 update=129 late-script=56 audio=150 render=1231 events=1521 tail/wait=151!
+SDL_audio: cb avg=2916us max=57970us over50ms=1/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=106!
+SDL_audio: cb avg=2933us max=15639us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=2959us max=61297us over50ms=1/50 (data_len=4096)
+WARNING: SST AGS stages: 5004 ms, 250 ticks; input=220 early-script=1181 controls=261 update=133 late-script=62 audio=174 render=1272 events=1477 tail/wait=151!
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=122!
+WARNING: sparcfb-gfx-noX: 12.7 fps (native 8-bit, scale=1)!
+SDL_audio: cb avg=2972us max=15406us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=2986us max=15492us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=199!
+WARNING: SST AGS stages: 5019 ms, 251 ticks; input=224 early-script=1205 controls=214 update=122 late-script=71 audio=160 render=1361 events=1403 tail/wait=166!
+SDL_audio: cb avg=3001us max=15556us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=123!
+WARNING: sparcfb-gfx-noX: 13.7 fps (native 8-bit, scale=1)!
+SDL_audio: cb avg=3014us max=15961us over50ms=0/50 (data_len=4096)
+WARNING: SST AGS stages: 5024 ms, 251 ticks; input=205 early-script=1259 controls=273 update=112 late-script=74 audio=218 render=1243 events=1399 tail/wait=171!
+SDL_audio: cb avg=3027us max=14937us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=105!
+SDL_audio: cb avg=3039us max=14893us over50ms=0/50 (data_len=4096)
+WARNING: SST AGS stages: 5003 ms, 251 ticks; input=213 early-script=1176 controls=235 update=126 late-script=54 audio=174 render=1333 events=1460 tail/wait=157!
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=105!
+WARNING: sparcfb-gfx-noX: 13.5 fps (native 8-bit, scale=1)!
+SDL_audio: cb avg=3051us max=22528us over50ms=0/50 (data_len=4096)
+SDL_audio: cb avg=3060us max=12827us over50ms=0/50 (data_len=4096)
+WARNING: SST blit batch=1 packed=1 direct=1 frames=50 us_per_frame=416!
+SDL_audio: cb avg=3082us max=51833us over50ms=1/50 (data_len=4096)

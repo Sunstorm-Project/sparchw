@@ -1,0 +1,10 @@
+Coded trial result: corruption persists with sync kept active during switch. CPU-visible source tags verified before output; complete hardware restoration passed.
+
+What new photo adds: redundant barcode structures reappear near image middle, outside their source-column region. Conservative exploratory decoder locates matched tags in46rows, using complete inverse pair validation and stable horizontal pair support. Previous preliminary64row count included clipped lower-confidence candidates and is superseded. Software/calibration limitations are explicit in metadata; source addresses are not electrically measured.
+
+Do not jump to conclusions:
+- Not a clean mode.
+- Does not prove a ROM patch is required.
+- Does not prove TCX alone is responsible; line/sampling alignment downstream can alter presentation.
+- CPU memory checks do not prove scanout interprets addresses identically.
+- No-clock/no-timing-write original-mode coded control is still missing and now prepared; no more speculative reset/strapping writes justified.

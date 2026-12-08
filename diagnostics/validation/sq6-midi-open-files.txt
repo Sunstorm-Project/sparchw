@@ -1,0 +1,45 @@
+
+1275:   /export/home/developer/tcx-scummvm-test/bin/scummvm --config=/export/home
+  Current rlimit: 64 file descriptors
+   0: S_IFCHR mode:0666 dev:32,24 ino:276497 uid:0 gid:3 rdev:13,2
+      O_RDONLY|O_LARGEFILE
+   1: S_IFREG mode:0644 dev:32,15 ino:1036804 uid:0 gid:1 size:1751
+      O_WRONLY|O_LARGEFILE
+   2: S_IFREG mode:0644 dev:32,15 ino:1036804 uid:0 gid:1 size:1751
+      O_WRONLY|O_LARGEFILE
+   3: S_IFCHR mode:0600 dev:32,24 ino:307204 uid:0 gid:1 rdev:54,0
+      O_RDWR
+   4: S_IFCHR mode:0600 dev:32,24 ino:276715 uid:0 gid:3 rdev:60,0
+      O_RDWR
+   5: S_IFCHR mode:0600 dev:32,24 ino:276521 uid:0 gid:1 rdev:16,0
+      O_RDWR|O_NONBLOCK|O_SYNC
+   6: S_IFSOCK mode:0666 dev:174,0 ino:64870 uid:0 gid:0 size:0
+      O_RDWR
+   7: S_IFCHR mode:0600 dev:32,24 ino:276520 uid:0 gid:1 rdev:17,0
+      O_RDONLY|O_NONBLOCK
+   8: S_IFREG mode:0644 dev:32,15 ino:1935420 uid:1001 gid:10 size:2309
+      O_WRONLY|O_LARGEFILE
+   9: S_IFCHR mode:0600 dev:32,24 ino:307204 uid:0 gid:1 rdev:54,0
+      O_RDWR
+  10: S_IFCHR mode:0600 dev:32,24 ino:276715 uid:0 gid:3 rdev:60,0
+      O_RDWR
+  11: S_IFCHR mode:0000 dev:32,24 ino:8505 uid:0 gid:0 rdev:108,48
+      O_WRONLY
+  12: S_IFREG mode:0755 dev:32,15 ino:2856992 uid:1001 gid:10 size:6118
+      O_RDONLY|O_LARGEFILE
+  13: S_IFREG mode:0755 dev:32,15 ino:2857005 uid:1001 gid:10 size:2780
+      O_RDONLY|O_LARGEFILE
+  14: S_IFREG mode:0755 dev:32,15 ino:2856968 uid:1001 gid:10 size:435838311
+      O_RDONLY|O_LARGEFILE
+  15: S_IFREG mode:0755 dev:32,15 ino:2856995 uid:1001 gid:10 size:36011811
+      O_RDONLY|O_LARGEFILE
+  16: S_IFREG mode:0755 dev:32,15 ino:2856998 uid:1001 gid:10 size:41150806
+      O_RDONLY|O_LARGEFILE
+  17: S_IFREG mode:0644 dev:32,24 ino:614430 uid:0 gid:2 size:90274
+      O_RDONLY|O_LARGEFILE
+  18: S_IFREG mode:0644 dev:32,24 ino:614436 uid:0 gid:2 size:3315855
+      O_RDONLY|O_LARGEFILE
+  19: S_IFCHR mode:0600 dev:32,24 ino:307268 uid:0 gid:3 rdev:56,1
+      O_WRONLY|O_LARGEFILE
+crw-------   1 root     sys       56,  1 Oct 28 22:40 /dev/bppmidi0
+
