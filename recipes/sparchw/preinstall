@@ -2,8 +2,9 @@
 set -eu
 
 install_root=${PKG_INSTALL_ROOT:-/}
+case "$install_root" in /) install_root= ;; esac
 for legacy in SSTspfb SSTspin SSTspau SSTspmi; do
-    if test -d "${install_root%/}/var/sadm/pkg/$legacy"; then
+    if test -d "${install_root}/var/sadm/pkg/$legacy"; then
         echo "sparchw: $legacy still owns files required by SSTsphw" >&2
         exit 1
     fi
