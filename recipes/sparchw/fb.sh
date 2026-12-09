@@ -100,11 +100,13 @@ STUB_EOF
     local install_bin="${staging_destination}${PREFIX}/bin"
     mkdir -p "${install_bin}" || return 1
 
+    # Use Solaris libraries from the pristine sysroot. The cross GCC defaults
+    # include libsolcompat, which must not be loaded by the setuid guardian.
     log "  Building validated TCX mode guardian..."
-    ${CC} --sysroot="${SYSROOT_ORIG:-${SYSROOT}}" -mcpu=v8 -O2 \
+    ${CC} --sysroot="${SYSROOT_ORIG:-${SYSROOT}}" -nodefaultlibs -mcpu=v8 -O2 \
         -Wno-incompatible-pointer-types -Wno-implicit-int \
         -Wl,-R,/usr/lib -o "${install_bin}/tcx-mode-run" "${source_directory}/tcx-runtime/tcx-mode-run.c" \
-        -lsocket -lnsl > "${LOGS}/tcx-mode-run-compile.log" 2>&1 \
+        -lsocket -lnsl -lc -lgcc -lgcc_eh > "${LOGS}/tcx-mode-run-compile.log" 2>&1 \
         || { tail -20 "${LOGS}/tcx-mode-run-compile.log"; return 1; }
     chmod 4755 "${install_bin}/tcx-mode-run" || return 1
     mkdir -p "${staging_destination}${PREFIX}/libexec" || return 1
@@ -112,9 +114,9 @@ STUB_EOF
         "${staging_destination}${PREFIX}/libexec/tcx-console" || return 1
 
     # This library runs in the unprivileged application, after UID drop.
-    ${CC} --sysroot="${SYSROOT_ORIG:-${SYSROOT}}" -mcpu=v8 -O2 -fPIC -shared -Wl,-z,defs \
+    ${CC} --sysroot="${SYSROOT_ORIG:-${SYSROOT}}" -nodefaultlibs -mcpu=v8 -O2 -fPIC -shared -Wl,-z,defs \
         -Wl,-R,/usr/lib -o "${staging_destination}${PREFIX}/libexec/tcx-opl-client.so" \
-        "${source_directory}/tcx-runtime/tcx-opl-client.c" -ldl -lpthread -lsocket -lnsl \
+        "${source_directory}/tcx-runtime/tcx-opl-client.c" -ldl -lpthread -lsocket -lnsl -lc -lgcc -lgcc_eh \
         > "${LOGS}/tcx-opl-client-compile.log" 2>&1 \
         || { tail -30 "${LOGS}/tcx-opl-client-compile.log"; return 1; }
     chmod 0755 "${staging_destination}${PREFIX}/libexec/tcx-opl-client.so" || return 1
