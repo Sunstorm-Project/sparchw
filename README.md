@@ -18,5 +18,3 @@ Run as root from the download directory.
 ```sh
 pkgadd -d "$(pwd)/SSTsphw-1.0.0.pkg" SSTsphw
 ```
-
-Sunstorm builds the package with [the sparchw recipe](recipes/sparchw/).
