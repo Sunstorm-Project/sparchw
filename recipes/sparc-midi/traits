@@ -1,0 +1,13 @@
+# Package traits — sparc-midi
+# Homegrown SS4/SS5 MIDI stack: userland library + OSS sys/soundcard.h
+# shim + package-owned bppmidi kernel driver under /kernel/drv.
+workload_profileable=no
+loop_heavy=no
+threads_self_managed=no
+alias_clean=yes
+alignment_clean=yes
+strict_fp=no
+mp_candidate=no
+large_locality_sensitive=no
+vis_beneficial=no
+expected_outputs=headers,library,kernel_module
